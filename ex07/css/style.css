@@ -1,0 +1,20 @@
+:root {
+  --do-chinh: #c8102e;
+  --hong-nhat: #fbe3e8;
+  --trang: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: var(--hong-nhat);
+  font-family: Arial, sans-serif;
+}
+
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: var(--trang);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
