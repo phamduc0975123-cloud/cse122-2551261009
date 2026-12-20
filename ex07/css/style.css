@@ -32,3 +32,13 @@ header {
   padding: 7px;
   text-align: center;
 }
+.than-bai {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.vach {
+  background: var(--do-chinh);
+}
