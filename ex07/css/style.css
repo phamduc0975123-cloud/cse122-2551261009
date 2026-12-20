@@ -18,3 +18,17 @@ body {
   background: var(--trang);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
 }
+header {
+  background: var(--do-chinh);
+  color: var(--trang);
+  padding: 14px;
+  text-align: center;
+}
+
+.dai-phu {
+  background: var(--hong-nhat);
+  color: var(--do-chinh);
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+}
