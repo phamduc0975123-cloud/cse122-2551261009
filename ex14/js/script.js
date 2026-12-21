@@ -42,3 +42,5 @@ const wonders = [
     alt: "Hệ thống thạch nhũ kỳ ảo bên trong Động Phong Nha",
   },
 ];
+
+const wondersGrid = document.getElementById("wonders-grid");
