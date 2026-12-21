@@ -42,3 +42,9 @@ header {
 .vach {
   background: var(--do-chinh);
 }
+.cot-trai img {
+  float: right;
+  width: 200px;
+  height: auto;
+  margin: 0 0 10px 15px;
+}
