@@ -20,4 +20,25 @@ const wonders = [
     image: "images/3-thac-ban-gioc.jpg",
     alt: "Các tầng thác nước trắng xóa đổ xuống tại Thác Bản Giốc, Cao Bằng",
   },
+  {
+    id: 4,
+    name: "Fansipan",
+    description: "“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai.",
+    image: "images/4-fansipan.jpg",
+    alt: "Biển mây bao phủ đỉnh núi Fansipan ở Lào Cai",
+  },
+  {
+    id: 5,
+    name: "Đồng bằng sông Cửu Long",
+    description: "Vựa lúa, miệt vườn sông nước trù phú miền Nam.",
+    image: "images/5-mekong.jpg",
+    alt: "Cảnh sinh hoạt ghe thuyền trên sông nước tại Đồng bằng sông Cửu Long",
+  },
+  {
+    id: 6,
+    name: "Động Phong Nha",
+    description: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.",
+    image: "images/6-phong-nha.jpg",
+    alt: "Hệ thống thạch nhũ kỳ ảo bên trong Động Phong Nha",
+  },
 ];
