@@ -172,6 +172,10 @@ cse122-2551261009/
 
 ![Demo Bài 08 - 3](ex08/images/preview-3.png)
 
+### Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online)
+
+![Demo Bài 09](ex09/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
