@@ -40,3 +40,62 @@ body {
   box-shadow: 0 12px 30px var(--shadow-wrapper);
   text-align: center;
 }
+
+.page-header {
+  margin-bottom: 18px;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.calendar-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 8px;
+  padding: 18px 16px;
+  margin: 0 auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.calendar-year {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-red);
+  margin-bottom: 4px;
+}
+
+.calendar-month {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-blue);
+  margin-bottom: 6px;
+}
+
+.calendar-day {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-red);
+  margin: 6px 0;
+}
+
+.calendar-weekday {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-blue);
+  margin-top: 6px;
+}
+
+.greeting-text {
+  color: var(--color-red);
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 500;
+  margin: 16px 0;
+}
