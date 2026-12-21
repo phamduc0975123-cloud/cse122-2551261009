@@ -151,3 +151,26 @@ body {
   object-fit: cover;
   display: block;
 }
+
+.ve-dau-trang {
+  text-align: right;
+  font-size: 13.5px;
+}
+
+.ve-dau-trang a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.ve-dau-trang a:hover {
+  text-decoration: underline;
+}
+
+.chan-trang {
+  border-top: 1px solid var(--border-light);
+  padding: 12px 24px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-muted);
+  background-color: var(--bg-card);
+}
