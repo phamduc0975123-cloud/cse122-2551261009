@@ -79,3 +79,13 @@ function resetStatus() {
   formStatus.hidden = true;
   formStatus.textContent = "";
 }
+
+fullNameInput.addEventListener("input", () => {
+  resetStatus();
+  validateFullName();
+});
+
+emailInput.addEventListener("input", () => {
+  resetStatus();
+  validateEmail();
+});
