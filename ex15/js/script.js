@@ -227,3 +227,45 @@ function deleteLastChar() {
   currentExpression = currentExpression.slice(0, -1);
   updateDisplay(currentExpression ? resultDisplay.textContent : "0");
 }
+
+keypad.addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button) {
+    return;
+  }
+
+  const action = button.dataset.action;
+  const value = button.dataset.value;
+
+  if (action === "clear") {
+    clearAll();
+  } else if (action === "equals") {
+    calculateResult();
+  } else if (value !== undefined) {
+    appendValue(value);
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  const key = event.key;
+
+  if (/^\d$/.test(key) || key === "." || key === "(" || key === ")" || key === "%") {
+    appendValue(key);
+  } else if (key === "+") {
+    appendValue("+");
+  } else if (key === "-") {
+    appendValue("−");
+  } else if (key === "*") {
+    appendValue("×");
+  } else if (key === "/") {
+    event.preventDefault();
+    appendValue("÷");
+  } else if (key === "Enter" || key === "=") {
+    event.preventDefault();
+    calculateResult();
+  } else if (key === "Backspace") {
+    deleteLastChar();
+  } else if (key === "Escape" || key.toLowerCase() === "c") {
+    clearAll();
+  }
+});
