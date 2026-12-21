@@ -11,3 +11,22 @@ const confirmPasswordFeedback = document.getElementById("confirm-password-feedba
 const formStatus = document.getElementById("form-status");
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function setFieldState(input, feedbackEl, isValid, message) {
+  input.classList.remove("is-error", "is-valid");
+  feedbackEl.classList.remove("is-error", "is-valid");
+
+  if (isValid) {
+    input.classList.add("is-valid");
+    input.setAttribute("aria-invalid", "false");
+    feedbackEl.classList.add("is-valid");
+    feedbackEl.textContent = "✓ Hợp lệ";
+  } else {
+    input.classList.add("is-error");
+    input.setAttribute("aria-invalid", "true");
+    feedbackEl.classList.add("is-error");
+    feedbackEl.textContent = `✗ ${message}`;
+  }
+
+  return isValid;
+}
