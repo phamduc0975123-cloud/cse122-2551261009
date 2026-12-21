@@ -267,3 +267,13 @@ body {
     padding: 12px 18px 16px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .add-task-form input,
+  .add-btn,
+  .checkbox-box,
+  .task-text,
+  .delete-btn {
+    transition: none;
+  }
+}
