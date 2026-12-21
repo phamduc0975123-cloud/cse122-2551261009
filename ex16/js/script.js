@@ -60,3 +60,20 @@ function renderTasks() {
 
   updateCounter();
 }
+
+function addTask(rawText) {
+  const text = rawText.trim();
+  if (!text) {
+    return;
+  }
+
+  const newTask = {
+    id: Date.now(),
+    text,
+    done: false,
+  };
+
+  tasks.push(newTask);
+  saveTasks();
+  renderTasks();
+}
