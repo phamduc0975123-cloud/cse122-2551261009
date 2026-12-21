@@ -77,3 +77,43 @@ function tokenize(expr) {
 
   return tokens;
 }
+
+function toRPN(tokens) {
+  const output = [];
+  const stack = [];
+
+  for (const token of tokens) {
+    if (token.type === "number") {
+      output.push(token);
+    } else if (token.type === "operator") {
+      while (
+        stack.length > 0 &&
+        stack[stack.length - 1].type === "operator" &&
+        PRECEDENCE[stack[stack.length - 1].value] >= PRECEDENCE[token.value]
+      ) {
+        output.push(stack.pop());
+      }
+      stack.push(token);
+    } else if (token.value === "(") {
+      stack.push(token);
+    } else if (token.value === ")") {
+      while (stack.length > 0 && stack[stack.length - 1].value !== "(") {
+        output.push(stack.pop());
+      }
+      if (stack.length === 0) {
+        throw new Error("Mismatched parentheses");
+      }
+      stack.pop();
+    }
+  }
+
+  while (stack.length > 0) {
+    const top = stack.pop();
+    if (top.value === "(" || top.value === ")") {
+      throw new Error("Mismatched parentheses");
+    }
+    output.push(top);
+  }
+
+  return output;
+}
