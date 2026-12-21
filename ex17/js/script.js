@@ -52,3 +52,14 @@ function validateEmail() {
   }
   return setFieldState(emailInput, emailFeedback, true);
 }
+
+function validatePassword() {
+  const value = passwordInput.value;
+  if (!value) {
+    return setFieldState(passwordInput, passwordFeedback, false, "Mật khẩu không được để trống.");
+  }
+  if (value.length < 6) {
+    return setFieldState(passwordInput, passwordFeedback, false, "Mật khẩu phải có ít nhất 6 ký tự.");
+  }
+  return setFieldState(passwordInput, passwordFeedback, true);
+}
