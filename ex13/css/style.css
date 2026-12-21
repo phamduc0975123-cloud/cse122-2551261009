@@ -117,3 +117,37 @@ button:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
+
+@media (max-width: 460px) {
+  .page-wrapper {
+    padding: 20px 14px;
+  }
+
+  .clock-board {
+    padding: 16px 10px;
+  }
+
+  .clock-digits {
+    gap: 3px;
+  }
+
+  .clock-digits img {
+    width: 32px;
+    height: 52px;
+  }
+
+  .clock-digits img.colon {
+    width: 14px;
+    height: 52px;
+  }
+
+  .greeting-text {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clock-digits img.colon {
+    transition: none;
+  }
+}
