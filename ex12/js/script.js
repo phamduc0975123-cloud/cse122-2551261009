@@ -13,3 +13,32 @@ const inputYear = document.getElementById("input-year");
 const weekdayFormatter = new Intl.DateTimeFormat("vi-VN", {
   weekday: "long",
 });
+
+function getGreetingByHour(hour) {
+  if (hour < 12) {
+    return "Chào buổi sáng!";
+  }
+  if (hour < 18) {
+    return "Chào buổi chiều!";
+  }
+  return "Chào buổi tối!";
+}
+
+function updateGreeting() {
+  const currentHour = new Date().getHours();
+  greetingMessage.textContent = getGreetingByHour(currentHour);
+}
+
+function formatWeekday(date) {
+  const raw = weekdayFormatter.format(date);
+  return raw.charAt(0).toUpperCase() + raw.slice(1);
+}
+
+function renderCalendar(day, month, year) {
+  const date = new Date(year, month - 1, day);
+
+  displayYear.textContent = String(year);
+  displayMonth.textContent = `Tháng ${month}`;
+  displayDay.textContent = String(day);
+  displayWeekday.textContent = formatWeekday(date);
+}
