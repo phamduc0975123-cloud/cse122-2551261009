@@ -177,3 +177,53 @@ function safeEvaluate(rawExpression) {
   const rpn = toRPN(tokens);
   return evaluateRPN(rpn);
 }
+
+function updateDisplay(resultText) {
+  expressionDisplay.textContent = currentExpression;
+  if (resultText !== undefined) {
+    resultDisplay.textContent = String(resultText);
+  }
+}
+
+function clearAll() {
+  currentExpression = "";
+  justEvaluated = false;
+  updateDisplay("0");
+}
+
+function appendValue(val) {
+  const isOperator = ["+", "−", "×", "÷", "%"].includes(val);
+
+  if (justEvaluated && !isOperator && val !== ")") {
+    currentExpression = "";
+  }
+  justEvaluated = false;
+
+  currentExpression += val;
+  updateDisplay();
+}
+
+function calculateResult() {
+  if (!currentExpression.trim()) {
+    return;
+  }
+
+  try {
+    const value = safeEvaluate(currentExpression);
+    updateDisplay(value);
+    justEvaluated = true;
+  } catch (error) {
+    resultDisplay.textContent =
+      error.message === "Divide by zero" ? "Lỗi chia 0" : "Lỗi cú pháp";
+    justEvaluated = true;
+  }
+}
+
+function deleteLastChar() {
+  if (justEvaluated) {
+    clearAll();
+    return;
+  }
+  currentExpression = currentExpression.slice(0, -1);
+  updateDisplay(currentExpression ? resultDisplay.textContent : "0");
+}
