@@ -192,3 +192,24 @@ body {
 .page-footer p {
   margin: 0;
 }
+
+@media (max-width: 420px) {
+  .page-wrapper {
+    padding: 18px 14px;
+  }
+
+  .form-fields {
+    gap: 8px;
+  }
+
+  .calendar-day {
+    font-size: 46px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .field-group input,
+  .submit-btn {
+    transition: none;
+  }
+}
