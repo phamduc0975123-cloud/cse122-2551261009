@@ -30,3 +30,14 @@ function setFieldState(input, feedbackEl, isValid, message) {
 
   return isValid;
 }
+
+function validateFullName() {
+  const value = fullNameInput.value.trim();
+  if (!value) {
+    return setFieldState(fullNameInput, fullNameFeedback, false, "Họ và tên không được để trống.");
+  }
+  if (value.length < 2) {
+    return setFieldState(fullNameInput, fullNameFeedback, false, "Họ và tên phải có tối thiểu 2 ký tự.");
+  }
+  return setFieldState(fullNameInput, fullNameFeedback, true);
+}
