@@ -9,3 +9,5 @@ const emailFeedback = document.getElementById("email-feedback");
 const passwordFeedback = document.getElementById("password-feedback");
 const confirmPasswordFeedback = document.getElementById("confirm-password-feedback");
 const formStatus = document.getElementById("form-status");
+
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
