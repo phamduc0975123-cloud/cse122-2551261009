@@ -102,3 +102,23 @@ confirmPasswordInput.addEventListener("input", () => {
   resetStatus();
   validateConfirmPassword();
 });
+
+registerForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const isNameValid = validateFullName();
+  const isEmailValid = validateEmail();
+  const isPasswordValid = validatePassword();
+  const isConfirmValid = validateConfirmPassword();
+
+  if (isNameValid && isEmailValid && isPasswordValid && isConfirmValid) {
+    formStatus.textContent = "✓ Đăng ký tài khoản thành công!";
+    formStatus.hidden = false;
+  } else {
+    resetStatus();
+    const firstInvalid = registerForm.querySelector(".is-error");
+    if (firstInvalid) {
+      firstInvalid.focus();
+    }
+  }
+});
