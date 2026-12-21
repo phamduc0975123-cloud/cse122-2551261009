@@ -39,6 +39,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang giới thiệu chương trình khuyến mãi dầu gội Double Rich với dải tiêu đề kép, bố cục 2 cột có vạch ngăn ở giữa, ảnh sản phẩm nổi bên phải cột trái và mục Cách thức nhận giải nằm dưới cột trái.
 - **Kỹ thuật sử dụng:** Dải tiêu đề kép (`<header>` và `.dai-phu`), bố cục lưới `grid-template-columns: 1fr 1px 1fr` với vạch ngăn dọc, ảnh chèn nổi `float: right`, ký hiệu ô vuông trước tiêu đề bằng `::before`.
 
+### 8. Bài 08: Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?” (`ex08/`)
+
+- **Mô tả ngắn:** Cổng thông tin gồm vùng tiêu đề chính, thanh điều hướng dọc bên trái (`210px`) và vùng nội dung chuyên mục bên phải (`1fr`); các bài viết ngắn được trình bày theo lưới 2 cột gồm tiêu đề, đoạn tóm tắt bên trái và ảnh minh họa rộng `140px` bên phải, kèm liên kết “Về đầu trang” ở cuối mỗi chuyên mục.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`) kèm SEO metadata, favicon và kích thước ảnh (`width`, `height`) chống Layout Shift; CSS Grid 2 cột (`210px 1fr`), lưới bài viết (`1fr 140px`), liên kết neo nội bộ, cuộn mượt (`scroll-behavior: smooth`), biến CSS (`:root`), Dark Mode (`prefers-color-scheme: dark`) và Responsive (`@media`).
+
 ## Cấu trúc thư mục
 
 ```text
