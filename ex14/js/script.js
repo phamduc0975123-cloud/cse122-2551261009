@@ -44,3 +44,34 @@ const wonders = [
 ];
 
 const wondersGrid = document.getElementById("wonders-grid");
+
+function createWonderCard(wonder, index) {
+  const card = document.createElement("article");
+  card.className = "wonder-card";
+  card.tabIndex = 0;
+
+  const img = document.createElement("img");
+  img.className = "wonder-image";
+  img.src = wonder.image;
+  img.alt = wonder.alt;
+  img.width = 320;
+  img.height = 150;
+  img.decoding = "async";
+  img.loading = index === 0 ? "eager" : "lazy";
+
+  const body = document.createElement("div");
+  body.className = "wonder-body";
+
+  const title = document.createElement("h2");
+  title.className = "wonder-title";
+  title.textContent = `${wonder.id}.${wonder.name}`;
+
+  const desc = document.createElement("p");
+  desc.className = "wonder-description";
+  desc.textContent = wonder.description;
+
+  body.append(title, desc);
+  card.append(img, body);
+
+  return card;
+}
