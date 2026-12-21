@@ -89,3 +89,16 @@ emailInput.addEventListener("input", () => {
   resetStatus();
   validateEmail();
 });
+
+passwordInput.addEventListener("input", () => {
+  resetStatus();
+  validatePassword();
+  if (confirmPasswordInput.value) {
+    validateConfirmPassword();
+  }
+});
+
+confirmPasswordInput.addEventListener("input", () => {
+  resetStatus();
+  validateConfirmPassword();
+});
