@@ -84,6 +84,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Ứng dụng To-do List cho phép thêm công việc mới (nút **Thêm** hoặc phím **Enter**), bật/tắt trạng thái hoàn thành, xóa từng công việc và tự động đếm số việc chưa hoàn thành; dữ liệu được lưu trong `localStorage` nên không mất khi tải lại trang.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<form>`, `<ul>`, `<footer>`) kèm nhãn `.sr-only`, `aria-required`, `aria-pressed` và `aria-live="polite"`; CSS3 Flexbox, biến CSS (`:root`), trạng thái `.done` gạch ngang, `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript thao tác DOM bằng `createElement` + `DocumentFragment`, lưu trữ `localStorage` và cập nhật bộ đếm.
 
+### 17. Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript - Form Validation (`ex17/`)
+
+- **Mô tả ngắn:** Biểu mẫu **Đăng ký tài khoản** gồm 4 trường (Họ và tên, Email, Mật khẩu, Xác nhận mật khẩu) được kiểm tra ngay khi bấm **Đăng ký** và khi người dùng gõ sửa, với phản hồi trực quan viền xanh `#16a34a` / viền đỏ `#dc2626` kèm dòng `✓ Hợp lệ` hoặc `✗ Lý do lỗi`.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<form novalidate>`, `<label for>`, `<footer>`) kèm `aria-required`, `aria-invalid`, `aria-describedby` và `aria-live="polite"`; CSS3 biến CSS (`:root`), trạng thái `.is-valid` / `.is-error`, `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript dùng biểu thức chính quy `EMAIL_REGEX`, `event.preventDefault()`, đối chiếu mật khẩu và tự động focus vào ô lỗi đầu tiên.
+
 ## Cấu trúc thư mục
 
 ```text
