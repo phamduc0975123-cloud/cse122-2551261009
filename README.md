@@ -54,6 +54,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Biểu mẫu liên hệ khách hàng đặt trong khung rộng `660px`, bo góc `12px`, đổ bóng nhẹ với header nền xanh cổ vịt đậm (`#0f766e`) chữ trắng; 2 hàng đầu bố trí lưới 2 cột gồm Họ và tên, Email, Số điện thoại, Chủ đề (`<select>`), ô Nội dung (`<textarea rows="4">`), hộp kiểm đồng ý nhận email và cặp nút Gửi liên hệ / Nhập lại.
 - **Kỹ thuật sử dụng:** HTML5 Form (`<form>`, `<label for="...">`, `<input type="text|email|tel|checkbox">`, `<select>`, `<textarea>`, `<button type="submit|reset">`) kèm ràng buộc `required`, `autocomplete` và `inputmode`; CSS Grid (`grid-template-columns: 1fr 1fr`), Flexbox, biến CSS (`:root`), trạng thái `:focus` và Responsive (`@media`).
 
+### 11. Bài 11: Thư viện ảnh danh thắng Việt Nam - figure / figcaption (`ex11/`)
+
+- **Mô tả ngắn:** Bộ sưu tập 6 danh thắng tiêu biểu của Việt Nam (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) trên nền giao diện tối hiện đại (`#0f172a`), sử dụng cặp thẻ ngữ nghĩa `<figure>` và `<figcaption>` kết hợp lưới CSS Grid 3 cột × 2 hàng đồng đều.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<main>`, `<header>`, `<section>`, `<figure>`, `<figcaption>`, `<footer>`) kèm SEO metadata, favicon và thuộc tính `width`/`height`/`alt` trên ảnh; CSS Grid 3 cột (`repeat(3, 1fr)`, `gap: 18px`), đồng bộ chiều cao ảnh bằng `height: 170px; object-fit: cover; display: block;`, biến CSS (`:root`), hiệu ứng hover nhẹ, hỗ trợ `:focus-visible` / `:focus-within` và Responsive (`@media` 2 cột / 1 cột).
+
 ## Cấu trúc thư mục
 
 ```text
