@@ -152,6 +152,14 @@ cse122-2551261009/
 
 ![Demo Bài 07](ex07/images/preview.png)
 
+### Bài 08: Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?”
+
+![Demo Bài 08 - 1](ex08/images/preview-1.png)
+
+![Demo Bài 08 - 2](ex08/images/preview-2.png)
+
+![Demo Bài 08 - 3](ex08/images/preview-3.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
