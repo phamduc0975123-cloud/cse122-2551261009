@@ -162,3 +162,24 @@ body {
 .page-footer p {
   margin: 0;
 }
+
+@media (max-width: 480px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  .page-header h1 {
+    font-size: 22px;
+  }
+
+  .register-form {
+    padding: 20px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .form-group input,
+  .submit-btn {
+    transition: none;
+  }
+}
