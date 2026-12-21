@@ -85,3 +85,41 @@ body {
   outline: 2px solid var(--color-primary);
   outline-offset: 2px;
 }
+
+.wonder-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 3px solid var(--color-primary);
+}
+
+.wonder-body {
+  padding: 12px 14px 14px;
+}
+
+.wonder-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+.wonder-description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--color-text);
+}
+
+.page-footer {
+  border-top: 1px solid var(--color-border);
+  padding: 12px 24px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.page-footer p {
+  margin: 0;
+}
