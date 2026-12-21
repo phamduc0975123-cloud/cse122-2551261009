@@ -43,3 +43,20 @@ function updateCounter() {
   li.append(toggleBtn, deleteBtn);
   return li;
 }
+
+function renderTasks() {
+  taskList.textContent = "";
+
+  if (tasks.length === 0) {
+    emptyState.hidden = false;
+  } else {
+    emptyState.hidden = true;
+    const fragment = document.createDocumentFragment();
+    tasks.forEach((task) => {
+      fragment.appendChild(createTaskElement(task));
+    });
+    taskList.appendChild(fragment);
+  }
+
+  updateCounter();
+}
