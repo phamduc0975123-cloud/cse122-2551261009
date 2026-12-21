@@ -74,6 +74,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang chuyên đề giới thiệu 6 kỳ quan thiên nhiên tiêu biểu của Việt Nam (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) theo lưới thẻ 3 cột × 2 hàng được kết xuất động từ mảng đối tượng JavaScript.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`) kèm SEO metadata, favicon và ảnh có `alt`; CSS Grid 3 cột (`repeat(3, 1fr)`), ảnh `height: 150px; object-fit: cover;`, `:focus-visible`, biến CSS (`:root`), `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript kết xuất DOM an toàn bằng `createElement` + `DocumentFragment`, ảnh `loading="lazy"` và `decoding="async"`.
 
+### 15. Bài 15: Ứng dụng Máy tính bỏ túi - Calculator (`ex15/`)
+
+- **Mô tả ngắn:** Ứng dụng mô phỏng máy tính bỏ túi với màn hình LCD 2 dòng (biểu thức và kết quả cỡ lớn `34px`), bàn phím lưới 4 cột × 5 hàng trong đó nút `0` chiếm 2 cột, hỗ trợ cả bấm nút lẫn gõ bàn phím (`Enter`, `Backspace`, `Esc`).
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<footer>`) kèm `aria-label`, `aria-live="polite"` và `role="group"`; CSS Grid (`repeat(4, 1fr)`, `grid-column: span 2`), font monospace cho màn hình, biến CSS (`:root`), `:focus-visible` và `@media (prefers-reduced-motion: reduce)`; JavaScript tính biểu thức an toàn theo thuật toán Shunting-yard → RPN (không dùng `eval()`), hỗ trợ `+ − × ÷ % ()` và báo lỗi chia 0 / cú pháp.
+
 ## Cấu trúc thư mục
 
 ```text
