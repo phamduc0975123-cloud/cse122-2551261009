@@ -58,3 +58,14 @@ header {
   padding-left: 20px;
   line-height: 1.6;
 }
+@media (max-width: 640px) {
+  .than-bai {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-trai img {
+    float: none;
+    display: block;
+    margin: 0 auto 12px;
+  }
+}
