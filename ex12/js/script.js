@@ -62,3 +62,13 @@ function isValidDate(day, month, year) {
     candidate.getDate() === day
   );
 }
+
+function showError(message) {
+  errorMessage.textContent = message;
+  errorMessage.hidden = false;
+}
+
+function clearError() {
+  errorMessage.textContent = "";
+  errorMessage.hidden = true;
+}
