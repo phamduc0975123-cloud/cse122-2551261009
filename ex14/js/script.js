@@ -75,3 +75,13 @@ function createWonderCard(wonder, index) {
 
   return card;
 }
+
+function renderWonders() {
+  const fragment = document.createDocumentFragment();
+  wonders.forEach((wonder, index) => {
+    fragment.appendChild(createWonderCard(wonder, index));
+  });
+  wondersGrid.appendChild(fragment);
+}
+
+renderWonders();
