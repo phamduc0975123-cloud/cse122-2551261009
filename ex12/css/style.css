@@ -1,0 +1,42 @@
+:root {
+  --bg-page: #f1f5f9;
+  --bg-wrapper: rgba(255, 255, 255, 0.94);
+  --bg-card: #ffffff;
+  --color-red: #c62828;
+  --color-blue: #1565c0;
+  --color-blue-hover: #0d47a1;
+  --color-text: #1e293b;
+  --color-muted: #64748b;
+  --color-white: #ffffff;
+  --border-card: #cccccc;
+  --border-input: #cbd5e1;
+  --shadow-wrapper: rgba(15, 23, 42, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-page);
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--bg-wrapper);
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 12px 30px var(--shadow-wrapper);
+  text-align: center;
+}
