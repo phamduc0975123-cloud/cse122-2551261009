@@ -1,0 +1,51 @@
+:root {
+  --bg-page: #ebf3fc;
+  --bg-card: #ffffff;
+  --bg-sidebar: #f2f7fd;
+  --color-primary: #1668c1;
+  --color-primary-hover: #0d4b91;
+  --color-text: #222222;
+  --color-muted: #6c757d;
+  --color-white: #ffffff;
+  --border-light: #e2e8f0;
+  --shadow-portal: rgba(22, 104, 193, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background-color: var(--bg-page);
+  color: var(--color-text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.cong-thong-tin {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  background-color: var(--bg-card);
+  border-radius: 6px;
+  box-shadow: 0 8px 24px var(--shadow-portal);
+  overflow: hidden;
+}
+
+.tieu-de-trang {
+  padding: 20px 24px;
+  border-bottom: 2px solid var(--color-primary);
+  background-color: var(--bg-card);
+}
+
+.tieu-de-trang h1 {
+  margin: 0;
+  color: var(--color-primary);
+  font-size: 28px;
+  font-weight: bold;
+}
