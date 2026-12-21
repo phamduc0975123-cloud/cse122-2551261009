@@ -77,3 +77,11 @@ function addTask(rawText) {
   saveTasks();
   renderTasks();
 }
+
+function toggleTask(id) {
+  tasks = tasks.map((task) =>
+    task.id === id ? { ...task, done: !task.done } : task
+  );
+  saveTasks();
+  renderTasks();
+}
