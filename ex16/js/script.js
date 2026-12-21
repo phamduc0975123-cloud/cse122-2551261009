@@ -91,3 +91,12 @@ function deleteTask(id) {
   saveTasks();
   renderTasks();
 }
+
+taskForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  addTask(taskInput.value);
+  taskInput.value = "";
+  taskInput.focus();
+});
+
+renderTasks();
