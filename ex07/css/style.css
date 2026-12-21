@@ -48,3 +48,13 @@ header {
   height: auto;
   margin: 0 0 10px 15px;
 }
+.than-bai h2 {
+  color: #c8102e;
+  font-size: 18px;
+  margin: 12px 0 6px;
+}
+
+.than-bai ul {
+  padding-left: 20px;
+  line-height: 1.6;
+}
