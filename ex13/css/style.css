@@ -35,3 +35,25 @@ body {
   text-align: center;
   box-shadow: 0 16px 36px var(--shadow-card);
 }
+
+.page-header {
+  margin-bottom: 20px;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.clock-board {
+  background-color: var(--bg-clock);
+  border: 2px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 20px 14px;
+  display: inline-block;
+  width: 100%;
+}
