@@ -44,6 +44,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Cổng thông tin gồm vùng tiêu đề chính, thanh điều hướng dọc bên trái (`210px`) và vùng nội dung chuyên mục bên phải (`1fr`); các bài viết ngắn được trình bày theo lưới 2 cột gồm tiêu đề, đoạn tóm tắt bên trái và ảnh minh họa rộng `140px` bên phải, kèm liên kết “Về đầu trang” ở cuối mỗi chuyên mục.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`) kèm SEO metadata, favicon và kích thước ảnh (`width`, `height`) chống Layout Shift; CSS Grid 2 cột (`210px 1fr`), lưới bài viết (`1fr 140px`), liên kết neo nội bộ, cuộn mượt (`scroll-behavior: smooth`), biến CSS (`:root`), Dark Mode (`prefers-color-scheme: dark`) và Responsive (`@media`).
 
+### 9. Bài 09: Trang Hồ sơ cá nhân trực tuyến - CV Online (`ex09/`)
+
+- **Mô tả ngắn:** Thẻ Hồ sơ cá nhân (CV) 2 cột với cột trái nền xanh chuyển sắc (`#1565C0` → `#0d3f7a`) chứa ảnh đại diện chữ viết tắt **NA** hình tròn vẽ hoàn toàn bằng CSS và 5 thẻ kỹ năng dạng viên thuốc, cột phải nền trắng trình bày thông tin giới thiệu, học vấn và các liên kết cá nhân.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<main>`, `<article>`, `<aside>`, `<section>`, `<nav>`) kèm SEO metadata và liên kết ngoài an toàn (`rel="noopener noreferrer"`); CSS Grid 2 cột (`280px 1fr`), Flexbox, `linear-gradient`, `border-radius: 50%` và `999px`, biến CSS (`:root`) và Responsive (`@media`).
+
 ## Cấu trúc thư mục
 
 ```text
