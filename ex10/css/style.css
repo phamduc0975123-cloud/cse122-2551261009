@@ -111,3 +111,62 @@ body {
   border-color: var(--color-primary);
   box-shadow: 0 0 0 3px var(--shadow-focus);
 }
+
+.nhom-truong textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.nhom-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.nhom-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.nhom-checkbox label {
+  font-size: 14px;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.nhom-nut {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nut {
+  padding: 10px 20px;
+  font-size: 14.5px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nut-gui {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.nut-gui:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.nut-nhap-lai {
+  background-color: var(--bg-reset);
+  color: var(--color-text);
+}
+
+.nut-nhap-lai:hover {
+  background-color: var(--bg-reset-hover);
+}
