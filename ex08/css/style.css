@@ -93,3 +93,61 @@ body {
   text-decoration: underline;
   padding-left: 4px;
 }
+
+.noi-dung-chinh {
+  padding: 20px 24px;
+  background-color: var(--bg-card);
+}
+
+.chuyen-muc {
+  margin-bottom: 28px;
+  scroll-margin-top: 16px;
+}
+
+.chuyen-muc:last-child {
+  margin-bottom: 0;
+}
+
+.thanh-chuyen-muc {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: 16px;
+  font-weight: bold;
+  padding: 8px 14px;
+  margin: 0 0 16px;
+  border-radius: 4px;
+}
+
+.bai-viet-ngan {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 18px;
+  align-items: start;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px dashed var(--border-light);
+}
+
+.bai-viet-ngan:last-of-type {
+  margin-bottom: 10px;
+}
+
+.tom-tat h3 {
+  margin: 0 0 8px;
+  color: var(--color-primary);
+  font-size: 16px;
+}
+
+.tom-tat p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.bai-viet-ngan img {
+  width: 140px;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+  display: block;
+}
