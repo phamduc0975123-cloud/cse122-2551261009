@@ -11,3 +11,26 @@ const taskInput = document.getElementById("task-input");
 const taskList = document.getElementById("task-list");
 const emptyState = document.getElementById("empty-state");
 const taskCounter = document.getElementById("task-counter");
+
+function loadTasks() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (!saved) {
+      return [...defaultTasks];
+    }
+    const parsed = JSON.parse(saved);
+    return Array.isArray(parsed) ? parsed : [...defaultTasks];
+  } catch {
+    return [...defaultTasks];
+  }
+}
+
+let tasks = loadTasks();
+
+function saveTasks() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
+  } catch {
+    // Bỏ qua lỗi nếu trình duyệt chặn localStorage
+  }
+}
