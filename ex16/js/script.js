@@ -34,3 +34,7 @@ function saveTasks() {
     // Bỏ qua lỗi nếu trình duyệt chặn localStorage
   }
 }
+
+function updateCounter() {
+  const remaining = tasks.filter((task) => !task.done).length;
+  taskCounter.textContent = `Còn ${remaining} việc chưa hoàn thành`; }  function createTaskElement(task) { const li = document.createElement("li"); li.className = task.done ? "task-item done" : "task-item";  const toggleBtn = document.createElement("button"); toggleBtn.type = "button"; toggleBtn.className = "task-toggle"; toggleBtn.setAttribute("aria-pressed", String(task.done)); toggleBtn.addEventListener("click", () => toggleTask(task.id));  const box = document.createElement("span"); box.className = "checkbox-box"; box.setAttribute("aria-hidden", "true"); box.textContent = task.done ? "✓" : "";  const text = document.createElement("span"); text.className = "task-text"; text.textContent = task.text;  toggleBtn.append(box, text);  const deleteBtn = document.createElement("button"); deleteBtn.type = "button"; deleteBtn.className = "delete-btn"; deleteBtn.textContent = "Xoá"; deleteBtn.setAttribute("aria-label", `Xoá công việc: ${task.text}`);
