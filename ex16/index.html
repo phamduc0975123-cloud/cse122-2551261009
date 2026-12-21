@@ -15,6 +15,18 @@
     </header>
 
     <main class="app-main">
+      <form class="add-task-form" id="task-form" autocomplete="off">
+        <label for="task-input" class="sr-only">Nhập công việc mới</label>
+        <input
+          type="text"
+          id="task-input"
+          name="task"
+          placeholder="Nhập công việc mới..."
+          aria-required="true"
+          required
+        >
+        <button type="submit" class="add-btn">Thêm</button>
+      </form>
     </main>
 
     <footer class="app-footer">
