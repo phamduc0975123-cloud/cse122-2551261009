@@ -57,3 +57,27 @@ body {
   display: inline-block;
   width: 100%;
 }
+
+.clock-digits {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.clock-digits img {
+  display: block;
+  width: 42px;
+  height: 68px;
+  object-fit: contain;
+}
+
+.clock-digits img.colon {
+  width: 18px;
+  height: 68px;
+  transition: opacity 0.2s ease;
+}
+
+.clock-digits img.colon.is-dim {
+  opacity: 0.2;
+}
