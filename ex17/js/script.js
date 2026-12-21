@@ -63,3 +63,14 @@ function validatePassword() {
   }
   return setFieldState(passwordInput, passwordFeedback, true);
 }
+
+function validateConfirmPassword() {
+  const value = confirmPasswordInput.value;
+  if (!value) {
+    return setFieldState(confirmPasswordInput, confirmPasswordFeedback, false, "Vui lòng nhập lại mật khẩu.");
+  }
+  if (value !== passwordInput.value) {
+    return setFieldState(confirmPasswordInput, confirmPasswordFeedback, false, "Mật khẩu xác nhận không khớp.");
+  }
+  return setFieldState(confirmPasswordInput, confirmPasswordFeedback, true);
+}
