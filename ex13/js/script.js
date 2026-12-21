@@ -18,3 +18,17 @@ function setDigitImage(element, digit) {
   element.src = getDigitImagePath(digit);
   element.alt = String(digit);
 }
+
+function getGreetingByHour(hour) {
+  if (hour < 12) {
+    return "Chào buổi sáng!";
+  }
+  if (hour < 18) {
+    return "Chào buổi chiều!";
+  }
+  return "Chào buổi tối!";
+}
+
+function padTwoDigits(number) {
+  return String(number).padStart(2, "0");
+}
