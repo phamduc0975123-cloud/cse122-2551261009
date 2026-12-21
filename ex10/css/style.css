@@ -170,3 +170,30 @@ body {
 .nut-nhap-lai:hover {
   background-color: var(--bg-reset-hover);
 }
+
+@media (max-width: 600px) {
+  .dau-form {
+    padding: 18px 20px;
+  }
+
+  .dau-form h1 {
+    font-size: 21px;
+  }
+
+  .noi-dung-form {
+    padding: 20px;
+  }
+
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .nhom-nut {
+    flex-direction: column;
+  }
+
+  .nut {
+    width: 100%;
+  }
+}
