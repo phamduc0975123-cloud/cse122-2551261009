@@ -318,6 +318,10 @@ cse122-2551261009/
 
 ![Demo Bài 15](ex15/images/preview.png)
 
+### Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List)
+
+![Demo Bài 16](ex16/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
