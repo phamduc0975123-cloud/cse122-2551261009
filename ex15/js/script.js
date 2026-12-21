@@ -13,3 +13,11 @@ const PRECEDENCE = {
   "/": 2,
   "%": 2,
 };
+
+function normalizeForCalc(expr) {
+  return expr
+    .replaceAll("×", "*")
+    .replaceAll("÷", "/")
+    .replaceAll("−", "-")
+    .replace(/\s+/g, "");
+}
