@@ -64,6 +64,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Ứng dụng mô phỏng tờ lịch bloc truyền thống gồm 4 dòng thông tin (Năm, Tháng, Ngày, Thứ trong tuần) trên nền ảnh lặp `Nen.gif`, kèm dòng lời chào tự động theo giờ hệ thống và biểu mẫu tra cứu ngày bất kỳ không tải lại trang.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<form>`, `<label for>`, `<footer>`) kèm `aria-live="polite"` và `aria-required="true"`; CSS3 Flexbox, biến CSS (`:root`), `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript dùng `new Date()`, `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`, `event.preventDefault()` và kiểm tra ngày hợp lệ.
 
+### 13. Bài 13: Đồng hồ số điện tử thời gian thực (`ex13/`)
+
+- **Mô tả ngắn:** Ứng dụng đồng hồ số LED 7 thanh hiển thị giờ phút giây theo thời gian thực (`hh:mm:ss`) bằng các ảnh GIF `00.gif`–`09.gif` cùng hai dấu hai chấm nhấp nháy trên nền đen `#000000`, kèm lời chào tự động theo giờ hệ thống.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<footer>`) kèm `width`/`height`/`alt` và lớp `.sr-only`; CSS3 Flexbox, biến CSS (`:root`), hiệu ứng nhấp nháy, `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript cập nhật mỗi giây bằng `setInterval(updateClock, 1000)`, tách hàng chục/hàng đơn vị bằng `Math.floor(n / 10)` và `n % 10`.
+
 ## Cấu trúc thư mục
 
 ```text
