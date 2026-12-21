@@ -1,8 +1,9 @@
 body {
   margin: 0;
   padding: 24px;
-  background: #fbe3e8;
+  background: #fde8ec;
   font-family: Arial, Helvetica, sans-serif;
+  color: #000000;
 }
 
 .khung-km {
@@ -15,14 +16,14 @@ body {
   overflow: hidden;
 }
 
-header {
+.khung-km > header {
   background: #c8102e;
   color: #ffffff;
   padding: 14px;
   text-align: center;
 }
 
-header h1 {
+.khung-km > header h1 {
   margin: 0;
   font-size: 26px;
 }
@@ -43,7 +44,19 @@ header h1 {
 }
 
 .vach {
+  grid-column: 2;
+  grid-row: 1 / span 2;
   background: #333333;
+}
+
+.cot-trai {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.cot-phai {
+  grid-column: 1;
+  grid-row: 2;
 }
 
 .cot-trai img {
@@ -51,7 +64,6 @@ header h1 {
   width: 150px;
   height: auto;
   margin: 0 0 10px 15px;
-  border-radius: 8px;
 }
 
 .than-bai h2 {
