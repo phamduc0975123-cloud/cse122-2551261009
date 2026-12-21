@@ -124,7 +124,14 @@ cse122-2551261009/
 │       ├── preview-3.png
 │       ├── Suc_khoe_03.jpg
 │       └── traucau.jpg
-└── ex09/
+├── ex09/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── preview.png
+└── ex10/
     ├── index.html
     ├── README.md
     ├── css/
@@ -136,7 +143,7 @@ cse122-2551261009/
 ## Cách chạy
 
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/phamduc0975123-cloud/cse122-2551261009.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex09/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex10/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
