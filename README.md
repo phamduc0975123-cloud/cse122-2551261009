@@ -49,6 +49,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Thẻ Hồ sơ cá nhân (CV) 2 cột với cột trái nền xanh chuyển sắc (`#1565C0` → `#0d3f7a`) chứa ảnh đại diện chữ viết tắt **NA** hình tròn vẽ hoàn toàn bằng CSS và 5 thẻ kỹ năng dạng viên thuốc, cột phải nền trắng trình bày thông tin giới thiệu, học vấn và các liên kết cá nhân.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<main>`, `<article>`, `<aside>`, `<section>`, `<nav>`) kèm SEO metadata và liên kết ngoài an toàn (`rel="noopener noreferrer"`); CSS Grid 2 cột (`280px 1fr`), Flexbox, `linear-gradient`, `border-radius: 50%` và `999px`, biến CSS (`:root`) và Responsive (`@media`).
 
+### 10. Bài 10: Trang Biểu mẫu liên hệ khách hàng - HTML5 Form (`ex10/`)
+
+- **Mô tả ngắn:** Biểu mẫu liên hệ khách hàng đặt trong khung rộng `660px`, bo góc `12px`, đổ bóng nhẹ với header nền xanh cổ vịt đậm (`#0f766e`) chữ trắng; 2 hàng đầu bố trí lưới 2 cột gồm Họ và tên, Email, Số điện thoại, Chủ đề (`<select>`), ô Nội dung (`<textarea rows="4">`), hộp kiểm đồng ý nhận email và cặp nút Gửi liên hệ / Nhập lại.
+- **Kỹ thuật sử dụng:** HTML5 Form (`<form>`, `<label for="...">`, `<input type="text|email|tel|checkbox">`, `<select>`, `<textarea>`, `<button type="submit|reset">`) kèm ràng buộc `required`, `autocomplete` và `inputmode`; CSS Grid (`grid-template-columns: 1fr 1fr`), Flexbox, biến CSS (`:root`), trạng thái `:focus` và Responsive (`@media`).
+
 ## Cấu trúc thư mục
 
 ```text
