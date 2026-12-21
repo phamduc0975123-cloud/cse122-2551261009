@@ -282,6 +282,10 @@ cse122-2551261009/
 
 ![Demo Bài 13](ex13/images/preview.png)
 
+### Bài 14: Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam
+
+![Demo Bài 14](ex14/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
