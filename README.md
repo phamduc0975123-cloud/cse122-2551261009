@@ -210,6 +210,10 @@ cse122-2551261009/
 
 ![Demo Bài 10](ex10/images/preview.png)
 
+### Bài 11: Thư viện ảnh danh thắng Việt Nam (figure / figcaption)
+
+![Demo Bài 11](ex11/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
