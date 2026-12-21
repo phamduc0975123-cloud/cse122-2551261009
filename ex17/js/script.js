@@ -41,3 +41,14 @@ function validateFullName() {
   }
   return setFieldState(fullNameInput, fullNameFeedback, true);
 }
+
+function validateEmail() {
+  const value = emailInput.value.trim();
+  if (!value) {
+    return setFieldState(emailInput, emailFeedback, false, "Email không được để trống.");
+  }
+  if (!EMAIL_REGEX.test(value)) {
+    return setFieldState(emailInput, emailFeedback, false, "Email không đúng định dạng (ví dụ: an.nv@tlu.edu.vn).");
+  }
+  return setFieldState(emailInput, emailFeedback, true);
+}
