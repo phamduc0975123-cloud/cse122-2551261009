@@ -72,3 +72,37 @@ function clearError() {
   errorMessage.textContent = "";
   errorMessage.hidden = true;
 }
+
+function handleFormSubmit(event) {
+  event.preventDefault();
+
+  const day = Number(inputDay.value.trim());
+  const month = Number(inputMonth.value.trim());
+  const year = Number(inputYear.value.trim());
+
+  if (!isValidDate(day, month, year)) {
+    showError("Ngày tháng năm không hợp lệ. Vui lòng kiểm tra lại!");
+    return;
+  }
+
+  clearError();
+  renderCalendar(day, month, year);
+}
+
+function initCalendarApp() {
+  const today = new Date();
+  const day = today.getDate();
+  const month = today.getMonth() + 1;
+  const year = today.getFullYear();
+
+  inputDay.value = day;
+  inputMonth.value = month;
+  inputYear.value = year;
+
+  renderCalendar(day, month, year);
+  updateGreeting();
+
+  calendarForm.addEventListener("submit", handleFormSubmit);
+}
+
+initCalendarApp();
