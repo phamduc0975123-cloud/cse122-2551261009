@@ -229,6 +229,10 @@ cse122-2551261009/
 
 ![Demo Bài 11](ex11/images/preview.png)
 
+### Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm
+
+![Demo Bài 12](ex12/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
