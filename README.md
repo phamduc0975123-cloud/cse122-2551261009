@@ -79,6 +79,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Ứng dụng mô phỏng máy tính bỏ túi với màn hình LCD 2 dòng (biểu thức và kết quả cỡ lớn `34px`), bàn phím lưới 4 cột × 5 hàng trong đó nút `0` chiếm 2 cột, hỗ trợ cả bấm nút lẫn gõ bàn phím (`Enter`, `Backspace`, `Esc`).
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<footer>`) kèm `aria-label`, `aria-live="polite"` và `role="group"`; CSS Grid (`repeat(4, 1fr)`, `grid-column: span 2`), font monospace cho màn hình, biến CSS (`:root`), `:focus-visible` và `@media (prefers-reduced-motion: reduce)`; JavaScript tính biểu thức an toàn theo thuật toán Shunting-yard → RPN (không dùng `eval()`), hỗ trợ `+ − × ÷ % ()` và báo lỗi chia 0 / cú pháp.
 
+### 16. Bài 16: Ứng dụng Quản lý danh sách việc cần làm - To-do List (`ex16/`)
+
+- **Mô tả ngắn:** Ứng dụng To-do List cho phép thêm công việc mới (nút **Thêm** hoặc phím **Enter**), bật/tắt trạng thái hoàn thành, xóa từng công việc và tự động đếm số việc chưa hoàn thành; dữ liệu được lưu trong `localStorage` nên không mất khi tải lại trang.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<form>`, `<ul>`, `<footer>`) kèm nhãn `.sr-only`, `aria-required`, `aria-pressed` và `aria-live="polite"`; CSS3 Flexbox, biến CSS (`:root`), trạng thái `.done` gạch ngang, `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript thao tác DOM bằng `createElement` + `DocumentFragment`, lưu trữ `localStorage` và cập nhật bộ đếm.
+
 ## Cấu trúc thư mục
 
 ```text
