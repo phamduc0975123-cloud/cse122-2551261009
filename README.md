@@ -59,6 +59,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Bộ sưu tập 6 danh thắng tiêu biểu của Việt Nam (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) trên nền giao diện tối hiện đại (`#0f172a`), sử dụng cặp thẻ ngữ nghĩa `<figure>` và `<figcaption>` kết hợp lưới CSS Grid 3 cột × 2 hàng đồng đều.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<main>`, `<header>`, `<section>`, `<figure>`, `<figcaption>`, `<footer>`) kèm SEO metadata, favicon và thuộc tính `width`/`height`/`alt` trên ảnh; CSS Grid 3 cột (`repeat(3, 1fr)`, `gap: 18px`), đồng bộ chiều cao ảnh bằng `height: 170px; object-fit: cover; display: block;`, biến CSS (`:root`), hiệu ứng hover nhẹ, hỗ trợ `:focus-visible` / `:focus-within` và Responsive (`@media` 2 cột / 1 cột).
 
+### 12. Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm (`ex12/`)
+
+- **Mô tả ngắn:** Ứng dụng mô phỏng tờ lịch bloc truyền thống gồm 4 dòng thông tin (Năm, Tháng, Ngày, Thứ trong tuần) trên nền ảnh lặp `Nen.gif`, kèm dòng lời chào tự động theo giờ hệ thống và biểu mẫu tra cứu ngày bất kỳ không tải lại trang.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<form>`, `<label for>`, `<footer>`) kèm `aria-live="polite"` và `aria-required="true"`; CSS3 Flexbox, biến CSS (`:root`), `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript dùng `new Date()`, `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`, `event.preventDefault()` và kiểm tra ngày hợp lệ.
+
 ## Cấu trúc thư mục
 
 ```text
