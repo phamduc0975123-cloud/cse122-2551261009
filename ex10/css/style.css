@@ -61,3 +61,53 @@ body {
   opacity: 0.92;
   line-height: 1.5;
 }
+
+.noi-dung-form {
+  padding: 24px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.nhom-truong {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.dong-2-cot .nhom-truong {
+  margin-bottom: 0;
+}
+
+.nhom-truong label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.nhom-truong input,
+.nhom-truong select,
+.nhom-truong textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 14.5px;
+  color: var(--color-text);
+  background-color: var(--color-white);
+  border: 1px solid var(--border-input);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nhom-truong input:focus,
+.nhom-truong select:focus,
+.nhom-truong textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--shadow-focus);
+}
