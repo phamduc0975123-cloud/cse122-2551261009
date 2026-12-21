@@ -74,3 +74,8 @@ function validateConfirmPassword() {
   }
   return setFieldState(confirmPasswordInput, confirmPasswordFeedback, true);
 }
+
+function resetStatus() {
+  formStatus.hidden = true;
+  formStatus.textContent = "";
+}
