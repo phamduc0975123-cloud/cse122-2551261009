@@ -117,3 +117,63 @@ function toRPN(tokens) {
 
   return output;
 }
+
+function evaluateRPN(rpn) {
+  const stack = [];
+
+  for (const token of rpn) {
+    if (token.type === "number") {
+      stack.push(token.value);
+      continue;
+    }
+
+    if (stack.length < 2) {
+      throw new Error("Invalid expression");
+    }
+
+    const b = stack.pop();
+    const a = stack.pop();
+
+    switch (token.value) {
+      case "+":
+        stack.push(a + b);
+        break;
+      case "-":
+        stack.push(a - b);
+        break;
+      case "*":
+        stack.push(a * b);
+        break;
+      case "/":
+        if (b === 0) {
+          throw new Error("Divide by zero");
+        }
+        stack.push(a / b);
+        break;
+      case "%":
+        if (b === 0) {
+          throw new Error("Divide by zero");
+        }
+        stack.push(a % b);
+        break;
+      default:
+        throw new Error("Unknown operator");
+    }
+  }
+
+  if (stack.length !== 1 || !Number.isFinite(stack[0])) {
+    throw new Error("Invalid result");
+  }
+
+  return Number(stack[0].toFixed(10));
+}
+
+function safeEvaluate(rawExpression) {
+  const normalized = normalizeForCalc(rawExpression);
+  if (!normalized) {
+    return 0;
+  }
+  const tokens = tokenize(normalized);
+  const rpn = toRPN(tokens);
+  return evaluateRPN(rpn);
+}
