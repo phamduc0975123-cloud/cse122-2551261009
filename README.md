@@ -69,6 +69,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Ứng dụng đồng hồ số LED 7 thanh hiển thị giờ phút giây theo thời gian thực (`hh:mm:ss`) bằng các ảnh GIF `00.gif`–`09.gif` cùng hai dấu hai chấm nhấp nháy trên nền đen `#000000`, kèm lời chào tự động theo giờ hệ thống.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<footer>`) kèm `width`/`height`/`alt` và lớp `.sr-only`; CSS3 Flexbox, biến CSS (`:root`), hiệu ứng nhấp nháy, `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript cập nhật mỗi giây bằng `setInterval(updateClock, 1000)`, tách hàng chục/hàng đơn vị bằng `Math.floor(n / 10)` và `n % 10`.
 
+### 14. Bài 14: Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam (`ex14/`)
+
+- **Mô tả ngắn:** Trang chuyên đề giới thiệu 6 kỳ quan thiên nhiên tiêu biểu của Việt Nam (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) theo lưới thẻ 3 cột × 2 hàng được kết xuất động từ mảng đối tượng JavaScript.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`) kèm SEO metadata, favicon và ảnh có `alt`; CSS Grid 3 cột (`repeat(3, 1fr)`), ảnh `height: 150px; object-fit: cover;`, `:focus-visible`, biến CSS (`:root`), `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript kết xuất DOM an toàn bằng `createElement` + `DocumentFragment`, ảnh `loading="lazy"` và `decoding="async"`.
+
 ## Cấu trúc thư mục
 
 ```text
