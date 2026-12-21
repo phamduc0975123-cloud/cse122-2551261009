@@ -336,6 +336,10 @@ cse122-2551261009/
 
 ![Demo Bài 16](ex16/images/preview.png)
 
+### Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
+
+![Demo Bài 17](ex17/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
