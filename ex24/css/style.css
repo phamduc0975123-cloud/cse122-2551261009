@@ -14,3 +14,7 @@
   --shadow-card: rgba(15, 23, 42, 0.08);
   --shadow-hot: rgba(79, 70, 229, 0.22);
 }
+
+* {
+  box-sizing: border-box;
+}
