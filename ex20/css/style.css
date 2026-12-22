@@ -10,3 +10,7 @@
   --color-white: #ffffff;
   --shadow-stage: rgba(0, 0, 0, 0.45);
 }
+
+* {
+  box-sizing: border-box;
+}
