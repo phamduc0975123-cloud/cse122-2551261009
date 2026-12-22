@@ -76,3 +76,14 @@
       </filter>
     </defs>
   </svg>
+
+  <script>
+    const effectTarget = document.getElementById("effect-target");
+    const controls = document.getElementById("effect-controls");
+    const statusText = document.getElementById("effect-status");
+    const buttons = controls.querySelectorAll(".effect-btn");
+
+    const ALL_EFFECT_CLASSES = Array.from(buttons).map(
+      (btn) => `effect-${btn.dataset.effect}`
+    );
+
