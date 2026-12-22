@@ -10,3 +10,6 @@
   --shadow-card: rgba(230, 81, 0, 0.08);
 }
 
+* {
+  box-sizing: border-box;
+}
