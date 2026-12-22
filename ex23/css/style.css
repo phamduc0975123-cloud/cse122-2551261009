@@ -8,3 +8,7 @@
   --shadow-card: rgba(15, 23, 42, 0.14);
   --shadow-card-hover: rgba(15, 23, 42, 0.24);
 }
+
+* {
+  box-sizing: border-box;
+}
