@@ -21,3 +21,11 @@ function loadSavedTheme() {
   }
   return document.body.classList.contains("dark");
 }
+
+function saveTheme(isDark) {
+  try {
+    localStorage.setItem(STORAGE_KEY, isDark ? "dark" : "light");
+  } catch {
+    // Bỏ qua nếu trình duyệt chặn localStorage
+  }
+}
