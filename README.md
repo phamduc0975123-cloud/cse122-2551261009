@@ -407,6 +407,10 @@ cse122-2551261009/
 
 ![Demo Bài 20](ex20/images/preview.png)
 
+### Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+
+![Demo Bài 21](ex21/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
