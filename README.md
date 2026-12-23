@@ -89,6 +89,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Biểu mẫu **Đăng ký tài khoản** gồm 4 trường (Họ và tên, Email, Mật khẩu, Xác nhận mật khẩu) được kiểm tra ngay khi bấm **Đăng ký** và khi người dùng gõ sửa, với phản hồi trực quan viền xanh `#16a34a` / viền đỏ `#dc2626` kèm dòng `✓ Hợp lệ` hoặc `✗ Lý do lỗi`.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<form novalidate>`, `<label for>`, `<footer>`) kèm `aria-required`, `aria-invalid`, `aria-describedby` và `aria-live="polite"`; CSS3 biến CSS (`:root`), trạng thái `.is-valid` / `.is-error`, `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript dùng biểu thức chính quy `EMAIL_REGEX`, `event.preventDefault()`, đối chiếu mật khẩu và tự động focus vào ô lỗi đầu tiên.
 
+### 18. Bài 18: Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột (`ex18/`)
+
+- **Mô tả ngắn:** Trang bài viết ẩm thực kể về **Bông điên điển – Món ngon mùa nước nổi** theo bố cục báo chí 2 cột (`2fr 1fr`), tiêu đề 2 dòng màu cam đậm `#E65100`, đoạn văn đầu có chữ cái đầu rơi (Drop Cap) và hộp chuyên đề **Hương vị miền Nam** liệt kê 7 đặc sản chia thành 2 cột.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<article>`, `<figure>`, `<aside>`, `<ul>`) kèm `aria-labelledby`, `loading="eager"` và `decoding="async"`; CSS3 CSS Grid `grid-template-columns: 2fr 1fr`, bộ chọn `p:first-of-type::first-letter` tạo Drop Cap, `columns: 2` trên danh sách, biến CSS (`:root`), `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`.
+
 ## Cấu trúc thư mục
 
 ```text
