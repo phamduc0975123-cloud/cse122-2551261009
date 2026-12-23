@@ -447,6 +447,10 @@ cse122-2551261009/
 
 ![Demo Bài 22](ex22/images/preview.png)
 
+### Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+
+![Demo Bài 23](ex23/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
