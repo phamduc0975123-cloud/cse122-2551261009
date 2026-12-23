@@ -9,8 +9,8 @@ Trang web trình bày bộ sưu tập 6 danh thắng tiêu biểu của Việt N
 - Biến CSS (`:root`), hiệu ứng hover nhẹ, hỗ trợ `:focus-visible` / `:focus-within` và Responsive (`@media` 2 cột / 1 cột).
 
 ## Cài đặt
-1. Clone repository về máy: `git clone https://github.com/Dng266/cse122-2551261016.git`
-2. Chuyển vào thư mục bài tập: `cd cse122-2551261016/ex11`
+1. Clone repository về máy: `git clone https://github.com/phamduc0975123-cloud/cse122-2551261009.git`
+2. Chuyển vào thư mục bài tập: `cd cse122-2551261009/ex11`
 
 ## Cách sử dụng
 - Mở trực tiếp tệp `index.html` bằng trình duyệt web (Chrome, Edge, Firefox).
@@ -27,7 +27,7 @@ Trang web trình bày bộ sưu tập 6 danh thắng tiêu biểu của Việt N
 ![Demo Bài 11 - Thư viện ảnh danh thắng Việt Nam](images/preview.png)
 
 ## Tác giả / Liên hệ
-- **Họ và tên:** Nguyễn Minh Dương
-- **Mã sinh viên:** 2551261016
-- **Lớp:** 67TTNT1 — Khoa Công nghệ thông tin, Trường Đại học Thủy lợi
-- **GitHub:** [@Dng266](https://github.com/Dng266)
+- **Họ và tên:** Phạm Minh Đức
+- **Mã sinh viên:** 2551261009
+- **Lớp:** 67TTNT1, Khoa Công nghệ thông tin, Trường Đại học Thủy lợi
+- **GitHub:** [phamduc0975123-cloud](https://github.com/phamduc0975123-cloud)
