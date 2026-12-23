@@ -114,6 +114,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Ứng dụng minh họa kỹ thuật **Dark / Light Theme**: bảng màu khai báo bằng biến CSS trong `:root` (chế độ Sáng) và ghi đè trong `body.dark` (chế độ Tối), điều khiển bằng nút gạt hình viên thuốc `64px × 32px`, chuyển màu mượt bằng `transition` và ghi nhớ lựa chọn vào `localStorage`.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<footer>`) kèm nút gạt `role="switch"`, `aria-checked`, `aria-live="polite"` và `:focus-visible`; CSS3 Custom Properties (`--bg`, `--text`, `--card`, `--border`, `--accent`), ghi đè khi có class `.dark`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript dùng `classList.toggle("dark")`, đồng bộ `aria-checked` và lưu lựa chọn vào `localStorage`.
 
+### 23. Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom (`ex23/`)
+
+- **Mô tả ngắn:** Trang thư viện ảnh trưng bày **6 danh thắng Việt Nam** (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) theo lưới 3 cột; mỗi ô ảnh bo góc `12px`, đổ bóng mềm, phóng to mượt `scale(1.12)` khi rê chuột và có lớp phủ chú thích gradient ở đáy ảnh.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<figure>`, `<figcaption>`, `<footer>`) kèm `tabindex="0"`, `width`/`height`, `loading="lazy"`/`eager` và `decoding="async"`; CSS3 CSS Grid `repeat(3, 1fr)`, `overflow: hidden`, `transform: scale(1.12)` kèm `transition`, lớp phủ `position: absolute` + `linear-gradient`, `object-fit: cover`, biến CSS (`:root`), `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`.
+
 ## Cấu trúc thư mục
 
 ```text
