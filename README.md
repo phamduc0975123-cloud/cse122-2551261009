@@ -99,6 +99,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang giới thiệu địa danh du lịch **Mũi Né – Phan Thiết** với bố cục 2 cột (ảnh đồi cát bên trái rộng `300px`, nội dung bên phải), tiêu đề màu vàng đồng `#C9A227` có hiệu ứng bóng đổ kép (`text-shadow`), khung nội dung viền nét đứt màu cam `2px dashed #E07B00` và các từ khóa địa danh được tô nổi bật bằng `<mark>`.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<figure>`, `<mark>`, `<footer>`) kèm `aria-labelledby` và mô tả `alt`; CSS3 CSS Grid `grid-template-columns: 300px 1fr`, `text-shadow` kép, biến CSS (`:root`), `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`.
 
+### 20. Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter (`ex20/`)
+
+- **Mô tả ngắn:** Ứng dụng tương tác cho phép thử nghiệm **13 hiệu ứng ảnh** (`Gray`, `Xray`, `Invert`, `FlipH`, `FlipV`, `Glow`, `Shadow`, `Bold Shadow`, `DropShadow`, `Blur`, `Wave`, `Mask`, `Alpha`) trên khung trưng bày nền tối `#1c2226`, kết hợp dòng chữ nghệ thuật *“Special For You”* ánh kim chuyển sắc.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa kèm `aria-pressed`, `aria-live="polite"` và lớp `.sr-only`; CSS3 `filter` (`grayscale`, `invert`, `contrast`, `brightness`, `drop-shadow`, `blur`), `transform` (`scaleX(-1)`, `scaleY(-1)`), `opacity`, `mask-image`, chữ ánh kim bằng `background-clip: text`, biến CSS (`:root`), `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; SVG Filter `<filter id="wave">` với `feTurbulence` và `feDisplacementMap` tạo hiệu ứng gợn sóng.
+
 ## Cấu trúc thư mục
 
 ```text
