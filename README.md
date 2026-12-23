@@ -104,6 +104,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Ứng dụng tương tác cho phép thử nghiệm **13 hiệu ứng ảnh** (`Gray`, `Xray`, `Invert`, `FlipH`, `FlipV`, `Glow`, `Shadow`, `Bold Shadow`, `DropShadow`, `Blur`, `Wave`, `Mask`, `Alpha`) trên khung trưng bày nền tối `#1c2226`, kết hợp dòng chữ nghệ thuật *“Special For You”* ánh kim chuyển sắc.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa kèm `aria-pressed`, `aria-live="polite"` và lớp `.sr-only`; CSS3 `filter` (`grayscale`, `invert`, `contrast`, `brightness`, `drop-shadow`, `blur`), `transform` (`scaleX(-1)`, `scaleY(-1)`), `opacity`, `mask-image`, chữ ánh kim bằng `background-clip: text`, biến CSS (`:root`), `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; SVG Filter `<filter id="wave">` với `feTurbulence` và `feDisplacementMap` tạo hiệu ứng gợn sóng.
 
+### 21. Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas (`ex21/`)
+
+- **Mô tả ngắn:** Trang cổng thông tin **“Hệ thống bài tập Lập trình Web”** chia giao diện thành 4 vùng rõ rệt (`banner`, `menu`, `main`, `ads`) bằng CSS Grid Areas thay cho `<frameset>` lỗi thời: banner đỏ `#C62828`, menu dọc chuyển sắc `#C62828` → `#8E0000`, vùng nội dung chính ở giữa và cột quảng cáo bên phải.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<nav>`, `<main>`, `<aside>`, `<section>`) kèm `width`/`height`, `loading="lazy"`/`eager` và `decoding="async"`; CSS3 `grid-template-areas: "banner banner banner" "menu main ads"`, biến CSS (`:root`), `:focus-visible`, `@media` responsive gộp về 1 cột và `@media (prefers-reduced-motion: reduce)`.
+
 ## Cấu trúc thư mục
 
 ```text
