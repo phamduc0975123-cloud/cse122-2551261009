@@ -148,3 +148,24 @@ body {
 .exercise-preview p {
   margin: 0;
 }
+
+/* Vùng Quảng cáo bên phải */
+.portal-ads {
+  grid-area: ads;
+  background-color: var(--bg-surface);
+  border-left: 1px solid var(--border-subtle);
+  padding: 18px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+}
+
+.portal-ads img {
+  width: 100%;
+  max-width: 160px;
+  height: auto;
+  display: block;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+}
