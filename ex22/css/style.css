@@ -1,3 +1,4 @@
+/* Chế độ Sáng (mặc định) */
 :root {
   --bg: #ffffff;
   --text: #0f172a;
@@ -8,6 +9,8 @@
   --thumb: #ffffff;
   --muted: #64748b;
 }
+
+/* Chế độ Tối */
 body.dark {
   --bg: #0f172a;
   --text: #e2e8f0;
@@ -22,6 +25,7 @@ body.dark {
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
   min-height: 100vh;
