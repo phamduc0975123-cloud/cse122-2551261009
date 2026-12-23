@@ -370,6 +370,10 @@ cse122-2551261009/
 
 ![Demo Bài 18](ex18/images/preview.png)
 
+### Bài 19: Trang địa danh “Mũi Né – Huyền bí và quyến rũ”
+
+![Demo Bài 19](ex19/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
