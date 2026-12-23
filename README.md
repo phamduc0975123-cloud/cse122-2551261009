@@ -353,6 +353,10 @@ cse122-2551261009/
 
 ![Demo Bài 17](ex17/images/preview.png)
 
+### Bài 18: Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột
+
+![Demo Bài 18](ex18/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
