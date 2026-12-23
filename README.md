@@ -109,6 +109,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang cổng thông tin **“Hệ thống bài tập Lập trình Web”** chia giao diện thành 4 vùng rõ rệt (`banner`, `menu`, `main`, `ads`) bằng CSS Grid Areas thay cho `<frameset>` lỗi thời: banner đỏ `#C62828`, menu dọc chuyển sắc `#C62828` → `#8E0000`, vùng nội dung chính ở giữa và cột quảng cáo bên phải.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<nav>`, `<main>`, `<aside>`, `<section>`) kèm `width`/`height`, `loading="lazy"`/`eager` và `decoding="async"`; CSS3 `grid-template-areas: "banner banner banner" "menu main ads"`, biến CSS (`:root`), `:focus-visible`, `@media` responsive gộp về 1 cột và `@media (prefers-reduced-motion: reduce)`.
 
+### 22. Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JavaScript (`ex22/`)
+
+- **Mô tả ngắn:** Ứng dụng minh họa kỹ thuật **Dark / Light Theme**: bảng màu khai báo bằng biến CSS trong `:root` (chế độ Sáng) và ghi đè trong `body.dark` (chế độ Tối), điều khiển bằng nút gạt hình viên thuốc `64px × 32px`, chuyển màu mượt bằng `transition` và ghi nhớ lựa chọn vào `localStorage`.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<footer>`) kèm nút gạt `role="switch"`, `aria-checked`, `aria-live="polite"` và `:focus-visible`; CSS3 Custom Properties (`--bg`, `--text`, `--card`, `--border`, `--accent`), ghi đè khi có class `.dark`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; JavaScript dùng `classList.toggle("dark")`, đồng bộ `aria-checked` và lưu lựa chọn vào `localStorage`.
+
 ## Cấu trúc thư mục
 
 ```text
