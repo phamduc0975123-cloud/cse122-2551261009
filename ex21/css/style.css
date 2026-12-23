@@ -169,3 +169,52 @@ body {
   border: 1px solid var(--border-subtle);
   border-radius: 4px;
 }
+
+/* Responsive: gộp về 1 cột trên thiết bị di động */
+@media (max-width: 768px) {
+  .portal-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "ads";
+  }
+
+  .portal-banner {
+    padding: 14px 16px;
+  }
+
+  .portal-banner h1 {
+    font-size: 20px;
+  }
+
+  .portal-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .portal-menu li {
+    flex: 1 1 50%;
+    border-right: 1px solid var(--color-menu-border);
+  }
+
+  .portal-main {
+    padding: 18px 16px;
+  }
+
+  .portal-ads {
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portal-menu a {
+    transition: none;
+  }
+}
