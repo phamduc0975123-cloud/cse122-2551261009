@@ -29,3 +29,12 @@ function saveTheme(isDark) {
     // Bỏ qua nếu trình duyệt chặn localStorage
   }
 }
+
+function handleToggleClick() {
+  const nextIsDark = !document.body.classList.contains("dark");
+  applyTheme(nextIsDark);
+  saveTheme(nextIsDark);
+}
+
+applyTheme(loadSavedTheme());
+themeToggle.addEventListener("click", handleToggleClick);
