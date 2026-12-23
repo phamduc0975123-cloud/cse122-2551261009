@@ -463,6 +463,10 @@ cse122-2551261009/
 
 ![Demo Bài 23](ex23/images/preview.png)
 
+### Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp - Pricing Table
+
+![Demo Bài 24](ex24/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
