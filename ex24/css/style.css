@@ -140,3 +140,34 @@ body {
   font-size: 15px;
   color: var(--color-text-secondary);
 }
+
+.plan-btn {
+  display: block;
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: 8px;
+  background-color: var(--bg-btn);
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.plan-btn:hover {
+  background-color: var(--bg-btn-hover);
+}
+
+.plan-btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.plan-btn-primary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.plan-btn:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
