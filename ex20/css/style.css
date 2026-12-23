@@ -103,3 +103,58 @@ body {
   background-clip: text;
   color: transparent;
 }
+
+/* 13 hiệu ứng CSS3 Filter, Transform & SVG Filter */
+.effect-gray {
+  filter: grayscale(1);
+}
+
+.effect-xray {
+  filter: grayscale(1) invert(1) contrast(1.25);
+}
+
+.effect-invert {
+  filter: invert(1);
+}
+
+.effect-flip-h {
+  transform: scaleX(-1);
+}
+
+.effect-flip-v {
+  transform: scaleY(-1);
+}
+
+.effect-glow {
+  filter: drop-shadow(0 0 12px rgba(250, 204, 21, 0.9)) brightness(1.1);
+}
+
+.effect-shadow {
+  filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.75));
+}
+
+.effect-bold-shadow {
+  filter: drop-shadow(10px 10px 0 rgba(0, 0, 0, 0.9));
+}
+
+.effect-drop-shadow {
+  filter: drop-shadow(8px 12px 14px rgba(13, 110, 253, 0.65));
+}
+
+.effect-blur {
+  filter: blur(4px);
+}
+
+.effect-wave {
+  filter: url("#wave");
+}
+
+.effect-mask {
+  filter: contrast(1.8) saturate(0) brightness(1.2);
+  -webkit-mask-image: radial-gradient(circle, #000 55%, transparent 100%);
+  mask-image: radial-gradient(circle, #000 55%, transparent 100%);
+}
+
+.effect-alpha {
+  opacity: 0.45;
+}
