@@ -10,8 +10,8 @@
 
 ## Cài đặt
 ```bash
-git clone [https://github.com/Dng266/cse122-2551261016.git](https://github.com/Dng266/cse122-2551261016.git)
-cd cse122-2551261016/ex20
+git clone https://github.com/phamduc0975123-cloud/cse122-2551261009.git
+cd cse122-2551261009/ex20
 ```
 
 ## Cách sử dụng
@@ -25,7 +25,7 @@ cd cse122-2551261016/ex20
 ![Demo Bài 20 - Phòng thí nghiệm hiệu ứng ảnh CSS3 và SVG Filter](images/preview.png)
 
 ## Tác giả / Liên hệ
-- **Họ và tên:** Nguyễn Minh Dương
-- **Mã sinh viên:** 2551261016
-- **Lớp:** 67TTNT1 — Khoa Công nghệ thông tin, Trường Đại học Thủy lợi
-- **GitHub:** [@Dng266](https://github.com/Dng266)
+- **Họ và tên:** Phạm Minh Đức
+- **Mã sinh viên:** 2551261009
+- **Lớp:** 67TTNT1, Khoa Công nghệ thông tin, Trường Đại học Thủy lợi
+- **GitHub:** [phamduc0975123-cloud](https://github.com/phamduc0975123-cloud)
