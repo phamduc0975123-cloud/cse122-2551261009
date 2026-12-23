@@ -119,6 +119,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang thư viện ảnh trưng bày **6 danh thắng Việt Nam** (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha) theo lưới 3 cột; mỗi ô ảnh bo góc `12px`, đổ bóng mềm, phóng to mượt `scale(1.12)` khi rê chuột và có lớp phủ chú thích gradient ở đáy ảnh.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<figure>`, `<figcaption>`, `<footer>`) kèm `tabindex="0"`, `width`/`height`, `loading="lazy"`/`eager` và `decoding="async"`; CSS3 CSS Grid `repeat(3, 1fr)`, `overflow: hidden`, `transform: scale(1.12)` kèm `transition`, lớp phủ `position: absolute` + `linear-gradient`, `object-fit: cover`, biến CSS (`:root`), `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`.
 
+### 24. Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp - Pricing Table (`ex24/`)
+
+- **Mô tả ngắn:** Trang **Bảng giá khoá học** gồm 3 gói dịch vụ (**Starter**, **Pro**, **Team**) xếp trên lưới 3 cột cao bằng nhau bằng CSS thuần (không nạp Bootstrap); gói **Pro** ở giữa được làm nổi bật bằng viền tím chàm `2px solid #4f46e5`, hiệu ứng nhấc cao `translateY(-10px)` và đổ bóng `rgba(79, 70, 229, 0.22)`.
+- **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<article>`, `<ul>`, `<footer>`) kèm `aria-label` và `:focus-visible`; CSS3 CSS Grid `repeat(3, 1fr)`, Flexbox dọc kết hợp `flex: 1` trên danh sách quyền lợi để căn thẳng hàng 3 nút ở đáy, lớp `.plan.hot` làm nổi bật gói Pro, biến CSS (`:root`), `@media (max-width: 768px)` chuyển về 1 cột và bỏ `translateY`, cùng `@media (prefers-reduced-motion: reduce)`.
+
 ## Cấu trúc thư mục
 
 ```text
