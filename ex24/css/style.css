@@ -183,3 +183,39 @@ body {
   margin: 0;
 }
 
+@media (max-width: 768px) {
+  body {
+    padding: 24px 14px;
+  }
+
+  .page-header {
+    margin-bottom: 24px;
+  }
+
+  .page-header h1 {
+    font-size: 25px;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .plan.hot,
+  .plan.hot:hover,
+  .plan:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan,
+  .plan-btn {
+    transition: none;
+  }
+
+  .plan:hover,
+  .plan.hot:hover {
+    transform: none;
+  }
+}
