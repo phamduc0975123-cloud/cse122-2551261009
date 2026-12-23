@@ -76,3 +76,21 @@ body {
   padding: 18px 20px;
   background-color: #fffdf9;
 }
+
+.destination-box p {
+  margin: 0 0 14px;
+  font-size: 15.5px;
+  text-align: justify;
+}
+
+.destination-box p:last-child {
+  margin-bottom: 0;
+}
+
+.highlight {
+  background-color: var(--bg-highlight);
+  color: #92400e;
+  font-weight: 600;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
