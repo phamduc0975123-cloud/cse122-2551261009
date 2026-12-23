@@ -57,3 +57,22 @@ body {
   gap: 24px;
   align-items: start;
 }
+
+.destination-media {
+  margin: 0;
+}
+
+.destination-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px var(--shadow-image);
+}
+
+.destination-box {
+  border: 2px dashed var(--color-orange);
+  border-radius: 8px;
+  padding: 18px 20px;
+  background-color: #fffdf9;
+}
