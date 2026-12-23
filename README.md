@@ -387,6 +387,10 @@ cse122-2551261009/
 
 ![Demo Bài 19](ex19/images/preview.png)
 
+### Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter
+
+![Demo Bài 20](ex20/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
