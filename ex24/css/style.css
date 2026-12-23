@@ -171,3 +171,15 @@ body {
   outline: 2px solid var(--color-primary);
   outline-offset: 2px;
 }
+
+.page-footer {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.page-footer p {
+  margin: 0;
+}
+
