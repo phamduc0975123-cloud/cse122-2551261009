@@ -425,6 +425,10 @@ cse122-2551261009/
 
 ![Demo Bài 21](ex21/images/preview.png)
 
+### Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JavaScript
+
+![Demo Bài 22](ex22/images/preview.png)
+
 ## Tác giả
 
 - **Họ và tên:** Phạm Minh Đức
