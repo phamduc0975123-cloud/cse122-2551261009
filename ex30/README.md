@@ -2,13 +2,13 @@
 
 ## Mô tả
 
-Trang **“Bảng điều khiển học phần Web”** của **CSE.TLU Admin** gồm thanh điều hướng bên trái (Sidebar) cố định 230px, bốn thẻ chỉ số KPI (Sinh viên, Đã nộp, Bài tập đang mở, Báo cáo chờ duyệt) với thanh tiến trình, và danh sách Hoạt động gần đây dạng List Group có huy hiệu trạng thái.
+Trang **“Bảng điều khiển học phần Web”** của **CSE.TLU Admin** gồm thanh điều hướng bên trái (Sidebar) cố định 230px, bốn thẻ chỉ số KPI (Sinh viên, Đã nộp, Chưa nộp, Điểm TB) có thanh tiến độ, và khối **Tiến độ theo chương** dạng List Group với huy hiệu trạng thái.
 
 ## Kỹ thuật áp dụng
 
-- **Bootstrap 6 (`6.0.0-alpha.2`):** Nạp qua CDN, bố cục `.container-fluid`, `.row.g-0.min-vh-100`, `.md:col-3` cho bốn thẻ KPI, `.card.shadow-sm.border-0`, `.progress` với `.progress-bar.theme-*`, `.list-group` và `.list-group-item`, `.nav.flex-column` cho menu, `.badge.theme-*` cho huy hiệu.
-- **HTML5 ngữ nghĩa & Trợ năng:** `<aside>` cho thanh bên, `<nav aria-label>`, `<main>`, `<header>`, `<section aria-label>` và `<section aria-labelledby>`, `aria-current="page"` cho mục đang chọn, `role="progressbar"` kèm `aria-valuenow`, `aria-valuemin`, `aria-valuemax` và `aria-label` cho từng thanh tiến trình.
-- **CSS tùy chỉnh:** `.sidebar` cố định 230px và `width: 100%` trên màn hình nhỏ dưới 768px, `--bs-progress-height: 6px` cho thanh tiến trình, `:focus-visible` cho menu và nút, `html { scroll-behavior: smooth }` và `@media (prefers-reduced-motion: reduce)`.
+- **Bootstrap 6 (`6.0.0-alpha.2`):** Nạp CSS và JS qua CDN (JS dạng `type="module"`), bố cục `.container-fluid.px-0` > `.row.g-0.min-vh-100`, `.md:col-3` cho bốn thẻ KPI, `.card.shadow-sm.border-0`, `.progress` với `.progress-bar.theme-*`, `.card-header.bg-white`, `.list-group.list-group-flush`, `.nav.flex-column` cho menu, `.badge.theme-*`.
+- **HTML5 ngữ nghĩa & Trợ năng:** `<aside>`, `<nav aria-label>`, `<main>`, `<header>`, `<section aria-label>`, `<section aria-labelledby>`, `aria-current="page"`, `role="progressbar"` kèm `aria-valuenow`, `aria-valuemin`, `aria-valuemax`.
+- **CSS tùy chỉnh (`css/style.css`):** `.sidebar` cố định 230px, nền tối và `width: 100%` dưới 768px; `--bs-progress-height: 6px` cho thanh tiến độ; `:focus-visible` cho menu và nút; `html { scroll-behavior: smooth }`; `@media (prefers-reduced-motion: reduce)`.
 
 ## Cài đặt
 
