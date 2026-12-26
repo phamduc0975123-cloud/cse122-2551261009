@@ -13,8 +13,8 @@ Trang chủ giới thiệu các điểm đến du lịch Việt Nam của **CSE.
 ## Cài đặt
 
 ```bash
-git clone [https://github.com/Dng266/cse122-2551261016.git](https://github.com/Dng266/cse122-2551261016.git)
-cd cse122-2551261016/ex25
+git clone https://github.com/phamduc0975123-cloud/cse122-2551261009.git
+cd cse122-2551261009/ex25
 ```
 
 ## Cách sử dụng
