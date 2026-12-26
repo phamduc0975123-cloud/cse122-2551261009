@@ -101,7 +101,7 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 
 ### 20. Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter (`ex20/`)
 
-- **Mô tả ngắn:** Ứng dụng tương tác cho phép thử nghiệm **13 hiệu ứng ảnh** (`Gray`, `Xray`, `Invert`, `FlipH`, `FlipV`, `Glow`, `Shadow`, `Bold Shadow`, `DropShadow`, `Blur`, `Wave`, `Mask`, `Alpha`) trên khung trưng bày nền tối `#1c2226`, kết hợp dòng chữ nghệ thuật *“Special For You”* ánh kim chuyển sắc.
+- **Mô tả ngắn:** Ứng dụng tương tác cho phép thử nghiệm **13 hiệu ứng ảnh** (`Gray`, `Xray`, `Invert`, `FlipH`, `FlipV`, `Glow`, `Shadow`, `Bold Shadow`, `DropShadow`, `Blur`, `Wave`, `Mask`, `Alpha`) trên khung trưng bày nền tối `#1c2226`, kết hợp dòng chữ nghệ thuật _“Special For You”_ ánh kim chuyển sắc.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa kèm `aria-pressed`, `aria-live="polite"` và lớp `.sr-only`; CSS3 `filter` (`grayscale`, `invert`, `contrast`, `brightness`, `drop-shadow`, `blur`), `transform` (`scaleX(-1)`, `scaleY(-1)`), `opacity`, `mask-image`, chữ ánh kim bằng `background-clip: text`, biến CSS (`:root`), `:focus-visible`, `@media` responsive và `@media (prefers-reduced-motion: reduce)`; SVG Filter `<filter id="wave">` với `feTurbulence` và `feDisplacementMap` tạo hiệu ứng gợn sóng.
 
 ### 21. Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas (`ex21/`)
@@ -123,6 +123,12 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 
 - **Mô tả ngắn:** Trang **Bảng giá khoá học** gồm 3 gói dịch vụ (**Starter**, **Pro**, **Team**) xếp trên lưới 3 cột cao bằng nhau bằng CSS thuần (không nạp Bootstrap); gói **Pro** ở giữa được làm nổi bật bằng viền tím chàm `2px solid #4f46e5`, hiệu ứng nhấc cao `translateY(-10px)` và đổ bóng `rgba(79, 70, 229, 0.22)`.
 - **Kỹ thuật sử dụng:** HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<article>`, `<ul>`, `<footer>`) kèm `aria-label` và `:focus-visible`; CSS3 CSS Grid `repeat(3, 1fr)`, Flexbox dọc kết hợp `flex: 1` trên danh sách quyền lợi để căn thẳng hàng 3 nút ở đáy, lớp `.plan.hot` làm nổi bật gói Pro, biến CSS (`:root`), `@media (max-width: 768px)` chuyển về 1 cột và bỏ `translateY`, cùng `@media (prefers-reduced-motion: reduce)`.
+
+### 25. Bài 25: Trang du lịch Việt Nam với Navbar & Grid (Bootstrap 6) (`ex25/`)
+
+- **Mô tả ngắn:** Trang chủ giới thiệu các điểm đến du lịch nổi bật của Việt Nam với thương hiệu **CSE.TLU Travel**, gồm thanh điều hướng Navbar dạng Drawer co giãn theo kích thước màn hình, khối Hero Banner nổi bật và lưới 12 cột hiển thị 3 thẻ địa danh (Vịnh Hạ Long, Thác Bản Giốc, Fansipan) có chiều cao đồng đều.
+
+- **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN, JavaScript dạng ES Module (`type="module"`), hệ thống khoảng cách 13 bậc và breakpoint tiền tố (`lg:navbar-expand`, `md:col-4`); Drawer sử dụng `<dialog class="drawer drawer-end">`, giao diện tối `data-bs-theme="dark"` và các lớp tiện ích như `fs-3xl`, `btn-outline theme-primary`; HTML5 ngữ nghĩa (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`) kèm `aria-label`, `aria-current="page"` và tối ưu ảnh bằng `width`, `height`, `loading`, `decoding`, `alt`; CSS3 sử dụng `object-fit: cover`, `scroll-behavior: smooth`, `:focus-visible` và `@media (prefers-reduced-motion: reduce)` để hỗ trợ trải nghiệm và khả năng truy cập.
 
 ## Cấu trúc thư mục
 
@@ -350,19 +356,29 @@ cse122-2551261009/
 │       ├── 5-mekong.jpg
 │       ├── 6-phong-nha.jpg
 │       └── preview.png
-└── ex24/
+├── ex24/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── preview.png
+└── ex25/
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
     └── images/
+        ├── 1-vinh-ha-long.jpg
+        ├── 3-thac-ban-gioc.jpg
+        ├── 4-fansipan.jpg
         └── preview.png
 ```
 
 ## Cách chạy
 
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/phamduc0975123-cloud/cse122-2551261009.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex24/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex25/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -466,6 +482,10 @@ cse122-2551261009/
 ### Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp - Pricing Table
 
 ![Demo Bài 24](ex24/images/preview.png)
+
+### Bài 25: Trang du lịch Việt Nam với Navbar & Grid (Bootstrap 6)
+
+![Demo Bài 25](ex25/images/preview.png)
 
 ## Tác giả
 
