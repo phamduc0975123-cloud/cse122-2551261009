@@ -136,6 +136,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 
 - **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN, JavaScript dạng ES Module (`type="module"`), Card (`.card`), màu nền và chữ (`.bg-success.fg-contrast-success`), lưới responsive (`row g-5`, `md:col-6`), `.form-field`, `input.radio`, `input.check` và các lớp nút `.btn-solid.theme-secondary`, `.btn-solid.theme-success`; HTML5 ngữ nghĩa (`<main>`, `<section>`, `<footer>`) kèm `role="radiogroup"`, `role="alert"`, `aria-live="polite"`, `aria-labelledby`; JavaScript kiểm tra dữ liệu bằng `checkValidity()` / `reportValidity()`, xử lý sự kiện submit và cập nhật thông báo bằng `textContent`; CSS tùy chỉnh `.club-card { max-width: 720px; }`, `:focus-visible` và `@media (prefers-reduced-motion: reduce)`.
 
+### 27. Bài 27: Trang danh lam thắng cảnh với Card, Dialog & Accordion (Bootstrap 6) (`ex27/`)
+
+- **Mô tả ngắn:** Trang **Danh lam thắng cảnh** gồm lưới 3 thẻ Card đồng chiều cao giới thiệu Hang Sơn Đoòng, Đồng bằng sông Cửu Long và Động Phong Nha; nút **Chi tiết** mở hộp thoại Dialog hiển thị lịch trình và giá vé tham khảo, còn khối câu hỏi thường gặp dùng Accordion.
+- **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN với JavaScript dạng ES Module (`type="module"`), lưới `row g-7` và `sm:col-6 lg:col-4`, thẻ `.card.h-100.shadow-sm`, `.btn-solid.theme-danger`; hộp thoại `<dialog class="dialog" id="md">` gốc của trình duyệt được điền nội dung bằng sự kiện `show.bs.dialog` và `textContent`; Accordion dựng trên `<details name="ac">` không cần JavaScript; HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`) kèm `width`/`height`, `loading`, `decoding` và `alt`; CSS3 `object-fit: cover`, `:focus-visible` và `@media (prefers-reduced-motion: reduce)`.
+
 ## Cấu trúc thư mục
 
 ```text
@@ -379,19 +384,29 @@ cse122-2551261009/
 │       ├── 3-thac-ban-gioc.jpg
 │       ├── 4-fansipan.jpg
 │       └── preview.png
-└── ex26/
+├── ex26/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── preview.png
+└── ex27/
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
     └── images/
+        ├── 2-son-doong.jpg
+        ├── 5-mekong.jpg
+        ├── 6-phong-nha.jpg
         └── preview.png
 ```
 
 ## Cách chạy
 
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/phamduc0975123-cloud/cse122-2551261009.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex25/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex27/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -503,6 +518,10 @@ cse122-2551261009/
 ### Bài 26: Form đăng ký Câu lạc bộ Lập trình Web với Bootstrap 6
 
 ![Demo Bài 26](ex26/images/preview.png)
+
+### Bài 27: Trang danh lam thắng cảnh với Card, Dialog & Accordion
+
+![Demo Bài 27](ex27/images/preview.png)
 
 ## Tác giả
 
