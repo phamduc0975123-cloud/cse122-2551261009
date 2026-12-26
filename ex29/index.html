@@ -145,3 +145,14 @@
 }
 
   setActivePage(currentPage);
+  
+pagination.addEventListener("click", (event) => {
+  const link = event.target.closest(".page-link");
+  if (!link) return;
+  event.preventDefault();
+
+  const value = link.closest(".page-item").dataset.page;
+  if (!isNaN(Number(value))) {
+    setActivePage(Number(value));
+  }
+});
