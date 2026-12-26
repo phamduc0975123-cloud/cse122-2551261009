@@ -1,5 +1,6 @@
 const form = document.getElementById("frmClb");
 const resultBox = document.getElementById("ketQua");
+
 form.addEventListener("submit", (e) => {
   e.preventDefault();
 
@@ -7,6 +8,7 @@ form.addEventListener("submit", (e) => {
     form.reportValidity();
     return;
   }
+
   const hoTen = document.getElementById("hoTen").value.trim();
   const maSv = document.getElementById("maSv").value.trim();
   const lop = document.getElementById("lop").value;
@@ -16,6 +18,7 @@ form.addEventListener("submit", (e) => {
   resultBox.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
   resultBox.classList.remove("d-none");
 });
+
 form.addEventListener("reset", () => {
   resultBox.textContent = "";
   resultBox.classList.add("d-none");
