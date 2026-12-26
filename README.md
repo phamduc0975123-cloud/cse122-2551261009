@@ -146,6 +146,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang **Khám phá điểm đến** kết hợp trình chiếu ảnh Carousel tự chạy, có chú thích phủ trên ảnh và chấm chỉ báo, với thanh Nav Pills chuyển đổi giữa 3 nội dung Giới thiệu, Lịch trình và Chi phí.
 - **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN với JavaScript dạng ES Module (`type="module"`), `.carousel.carousel-overlay.slide` với `data-bs-autoplay="true"`, `.carousel-indicators`, `.carousel-overlay-controls`, `.nav.nav-pills` với `data-bs-toggle="tab"`, `.tab-content` và `.tab-pane`; HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<footer>`) kèm `aria-roledescription`, `role="tablist"`, `role="tab"`, `role="tabpanel"`, `aria-controls` và `aria-labelledby`; CSS3 `object-fit: cover`, `max-width: 900px` cho container, `:focus-visible` và `@media (prefers-reduced-motion: reduce)`.
 
+### 29. Bài 29: Bảng kết quả học tập với Badge & Phân trang (Bootstrap 6) (`ex29/`)
+
+- **Mô tả ngắn:** Trang **Bảng kết quả học tập** hiển thị 5 sinh viên trong bảng có sọc nền và hiệu ứng rê chuột, mỗi dòng có huy hiệu **Đạt** hoặc **Thi lại**; phía dưới là thanh phân trang gồm nút Trước, các số trang 1 đến 3 và nút Sau.
+- **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN với JavaScript dạng ES Module (`type="module"`), `.card.shadow-sm`, `.table.table-striped.table-hover` trong `.table-responsive`, `.badge.theme-success` và `.badge.theme-warning`, `.pagination` với `.page-item` và `.page-link`; HTML5 ngữ nghĩa (`<main>`, `<section aria-labelledby>`, `<nav aria-label>`, `<footer>`) kèm `scope="col"`, `scope="row"`, `aria-current` và `aria-disabled`; JavaScript ủy quyền sự kiện trên thanh phân trang và cập nhật lớp `active`, `disabled` theo trang hiện tại; CSS3 `:focus-visible` và `@media (prefers-reduced-motion: reduce)`.
+
 ## Cấu trúc thư mục
 
 ```text
@@ -406,15 +411,22 @@ cse122-2551261009/
 │       ├── 5-mekong.jpg
 │       ├── 6-phong-nha.jpg
 │       └── preview.png
-└── ex28/
+├── ex28/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       └── preview.png
+└── ex29/
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
     └── images/
-        ├── 1-vinh-ha-long.jpg
-        ├── 2-son-doong.jpg
-        ├── 3-thac-ban-gioc.jpg
         └── preview.png
 ```
 
@@ -541,6 +553,10 @@ cse122-2551261009/
 ### Bài 28: Trình chiếu ảnh Carousel & Tabs
 
 ![Demo Bài 28](ex28/images/preview.png)
+
+### Bài 29: Bảng kết quả học tập với Badge & Phân trang
+
+![Demo Bài 29](ex29/images/preview.png)
 
 ## Tác giả
 
