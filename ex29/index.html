@@ -151,8 +151,12 @@ pagination.addEventListener("click", (event) => {
   if (!link) return;
   event.preventDefault();
 
-  const value = link.closest(".page-item").dataset.page;
-  if (!isNaN(Number(value))) {
+    const value = link.closest(".page-item").dataset.page;
+  if (value === "prev") {
+    setActivePage(currentPage - 1);
+  } else if (value === "next") {
+    setActivePage(currentPage + 1);
+  } else if (!isNaN(Number(value))) {
     setActivePage(Number(value));
   }
 });
