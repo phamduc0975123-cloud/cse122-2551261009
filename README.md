@@ -130,6 +130,12 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 
 - **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN, JavaScript dạng ES Module (`type="module"`), hệ thống khoảng cách 13 bậc và breakpoint tiền tố (`lg:navbar-expand`, `md:col-4`); Drawer sử dụng `<dialog class="drawer drawer-end">`, giao diện tối `data-bs-theme="dark"` và các lớp tiện ích như `fs-3xl`, `btn-outline theme-primary`; HTML5 ngữ nghĩa (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`) kèm `aria-label`, `aria-current="page"` và tối ưu ảnh bằng `width`, `height`, `loading`, `decoding`, `alt`; CSS3 sử dụng `object-fit: cover`, `scroll-behavior: smooth`, `:focus-visible` và `@media (prefers-reduced-motion: reduce)` để hỗ trợ trải nghiệm và khả năng truy cập.
 
+### 26. Bài 26: Form đăng ký Câu lạc bộ Lập trình Web với Bootstrap 6 (`ex26/`)
+
+- **Mô tả ngắn:** Biểu mẫu đăng ký **Câu lạc bộ Lập trình Web** được thiết kế bằng Bootstrap 6, đặt trong Card có header màu xanh lá, bố cục biểu mẫu 2 cột responsive gồm Họ và tên, Mã sinh viên, Email, Lớp và Kỹ năng yêu thích; hỗ trợ nút radio, checkbox, nút Đăng ký ngay và Nhập lại, kèm thông báo đăng ký thành công.
+
+- **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN, JavaScript dạng ES Module (`type="module"`), Card (`.card`), màu nền và chữ (`.bg-success.fg-contrast-success`), lưới responsive (`row g-5`, `md:col-6`), `.form-field`, `input.radio`, `input.check` và các lớp nút `.btn-solid.theme-secondary`, `.btn-solid.theme-success`; HTML5 ngữ nghĩa (`<main>`, `<section>`, `<footer>`) kèm `role="radiogroup"`, `role="alert"`, `aria-live="polite"`, `aria-labelledby`; JavaScript kiểm tra dữ liệu bằng `checkValidity()` / `reportValidity()`, xử lý sự kiện submit và cập nhật thông báo bằng `textContent`; CSS tùy chỉnh `.club-card { max-width: 720px; }`, `:focus-visible` và `@media (prefers-reduced-motion: reduce)`.
+
 ## Cấu trúc thư mục
 
 ```text
@@ -363,15 +369,22 @@ cse122-2551261009/
 │   │   └── style.css
 │   └── images/
 │       └── preview.png
-└── ex25/
+├── ex25/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       └── preview.png
+└── ex26/
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
     └── images/
-        ├── 1-vinh-ha-long.jpg
-        ├── 3-thac-ban-gioc.jpg
-        ├── 4-fansipan.jpg
         └── preview.png
 ```
 
@@ -486,6 +499,10 @@ cse122-2551261009/
 ### Bài 25: Trang du lịch Việt Nam với Navbar & Grid (Bootstrap 6)
 
 ![Demo Bài 25](ex25/images/preview.png)
+
+### Bài 26: Form đăng ký Câu lạc bộ Lập trình Web với Bootstrap 6
+
+![Demo Bài 26](ex26/images/preview.png)
 
 ## Tác giả
 
