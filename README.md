@@ -141,6 +141,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang **Danh lam thắng cảnh** gồm lưới 3 thẻ Card đồng chiều cao giới thiệu Hang Sơn Đoòng, Đồng bằng sông Cửu Long và Động Phong Nha; nút **Chi tiết** mở hộp thoại Dialog hiển thị lịch trình và giá vé tham khảo, còn khối câu hỏi thường gặp dùng Accordion.
 - **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN với JavaScript dạng ES Module (`type="module"`), lưới `row g-7` và `sm:col-6 lg:col-4`, thẻ `.card.h-100.shadow-sm`, `.btn-solid.theme-danger`; hộp thoại `<dialog class="dialog" id="md">` gốc của trình duyệt được điền nội dung bằng sự kiện `show.bs.dialog` và `textContent`; Accordion dựng trên `<details name="ac">` không cần JavaScript; HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`) kèm `width`/`height`, `loading`, `decoding` và `alt`; CSS3 `object-fit: cover`, `:focus-visible` và `@media (prefers-reduced-motion: reduce)`.
 
+### 28. Bài 28: Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) (`ex28/`)
+
+- **Mô tả ngắn:** Trang **Khám phá điểm đến** kết hợp trình chiếu ảnh Carousel tự chạy, có chú thích phủ trên ảnh và chấm chỉ báo, với thanh Nav Pills chuyển đổi giữa 3 nội dung Giới thiệu, Lịch trình và Chi phí.
+- **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN với JavaScript dạng ES Module (`type="module"`), `.carousel.carousel-overlay.slide` với `data-bs-autoplay="true"`, `.carousel-indicators`, `.carousel-overlay-controls`, `.nav.nav-pills` với `data-bs-toggle="tab"`, `.tab-content` và `.tab-pane`; HTML5 ngữ nghĩa (`<header>`, `<main>`, `<section>`, `<footer>`) kèm `aria-roledescription`, `role="tablist"`, `role="tab"`, `role="tabpanel"`, `aria-controls` và `aria-labelledby`; CSS3 `object-fit: cover`, `max-width: 900px` cho container, `:focus-visible` và `@media (prefers-reduced-motion: reduce)`.
+
 ## Cấu trúc thư mục
 
 ```text
@@ -391,22 +396,32 @@ cse122-2551261009/
 │   │   └── style.css
 │   └── images/
 │       └── preview.png
-└── ex27/
+├── ex27/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 2-son-doong.jpg
+│       ├── 5-mekong.jpg
+│       ├── 6-phong-nha.jpg
+│       └── preview.png
+└── ex28/
     ├── index.html
     ├── README.md
     ├── css/
     │   └── style.css
     └── images/
+        ├── 1-vinh-ha-long.jpg
         ├── 2-son-doong.jpg
-        ├── 5-mekong.jpg
-        ├── 6-phong-nha.jpg
+        ├── 3-thac-ban-gioc.jpg
         └── preview.png
 ```
 
 ## Cách chạy
 
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/phamduc0975123-cloud/cse122-2551261009.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex27/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex28/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -522,6 +537,10 @@ cse122-2551261009/
 ### Bài 27: Trang danh lam thắng cảnh với Card, Dialog & Accordion
 
 ![Demo Bài 27](ex27/images/preview.png)
+
+### Bài 28: Trình chiếu ảnh Carousel & Tabs
+
+![Demo Bài 28](ex28/images/preview.png)
 
 ## Tác giả
 
