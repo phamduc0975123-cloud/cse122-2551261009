@@ -128,4 +128,18 @@
       link.removeAttribute("aria-current");
     }
   });
+  
+  const prevDisabled = currentPage === 1;
+  const nextDisabled = currentPage === totalPages;
+
+  prevItem.classList.toggle("disabled", prevDisabled);
+  nextItem.classList.toggle("disabled", nextDisabled);
+
+  const prevLink = prevItem.querySelector(".page-link");
+  const nextLink = nextItem.querySelector(".page-link");
+
+  prevLink.setAttribute("aria-disabled", String(prevDisabled));
+  nextLink.setAttribute("aria-disabled", String(nextDisabled));
+  prevLink.tabIndex = prevDisabled ? -1 : 0;
+  nextLink.tabIndex = nextDisabled ? -1 : 0;
 }
