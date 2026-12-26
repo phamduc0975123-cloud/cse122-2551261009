@@ -189,5 +189,25 @@
         </button>
       </div>
     </dialog>
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <script type="module">
+      const dialog = document.getElementById("md");
+      const titleEl = document.getElementById("mdTitle");
+      const bodyEl = document.getElementById("mdBody");
+
+      dialog.addEventListener("show.bs.dialog", (event) => {
+        // Nút vừa được bấm: lấy dữ liệu từ data-title và data-info
+        const triggerButton = event.relatedTarget;
+        if (!triggerButton) return;
+
+        // Dùng textContent thay vì innerHTML để không chèn HTML từ dữ liệu
+        titleEl.textContent =
+          triggerButton.dataset.title || "Chi tiết địa danh";
+        bodyEl.textContent = triggerButton.dataset.info || "";
+      });
+    </script>
   </body>
 </html>
