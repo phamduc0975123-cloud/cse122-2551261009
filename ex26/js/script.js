@@ -7,3 +7,12 @@ form.addEventListener("submit", (e) => {
     form.reportValidity();
     return;
   }
+  const hoTen = document.getElementById("hoTen").value.trim();
+  const maSv = document.getElementById("maSv").value.trim();
+  const lop = document.getElementById("lop").value;
+  const selectedSkill = form.querySelector('input[name="kn"]:checked');
+  const kyNang = selectedSkill ? selectedSkill.value : "Chưa chọn";
+
+  resultBox.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
+  resultBox.classList.remove("d-none");
+});
