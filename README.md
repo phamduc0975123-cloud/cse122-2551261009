@@ -151,6 +151,11 @@ Repository lưu trữ toàn bộ mã nguồn các bài thực hành môn học *
 - **Mô tả ngắn:** Trang **Bảng kết quả học tập** hiển thị 5 sinh viên trong bảng có sọc nền và hiệu ứng rê chuột, mỗi dòng có huy hiệu **Đạt** hoặc **Thi lại**; phía dưới là thanh phân trang gồm nút Trước, các số trang 1 đến 3 và nút Sau.
 - **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN với JavaScript dạng ES Module (`type="module"`), `.card.shadow-sm`, `.table.table-striped.table-hover` trong `.table-responsive`, `.badge.theme-success` và `.badge.theme-warning`, `.pagination` với `.page-item` và `.page-link`; HTML5 ngữ nghĩa (`<main>`, `<section aria-labelledby>`, `<nav aria-label>`, `<footer>`) kèm `scope="col"`, `scope="row"`, `aria-current` và `aria-disabled`; JavaScript ủy quyền sự kiện trên thanh phân trang và cập nhật lớp `active`, `disabled` theo trang hiện tại; CSS3 `:focus-visible` và `@media (prefers-reduced-motion: reduce)`.
 
+### 30. Bài 30: Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) (`ex30/`)
+
+- **Mô tả ngắn:** Trang **Bảng điều khiển học phần Web** của CSE.TLU Admin gồm thanh điều hướng bên trái cố định 230px, bốn thẻ chỉ số KPI (Sinh viên, Đã nộp, Chưa nộp, Điểm TB) có thanh tiến độ, và khối **Tiến độ theo chương** dạng List Group với huy hiệu trạng thái.
+- **Kỹ thuật sử dụng:** Bootstrap 6 (`6.0.0-alpha.2`) nạp qua CDN với JavaScript dạng ES Module (`type="module"`), bố cục `.container-fluid` > `.row.g-0.min-vh-100`, `.md:col-3` cho bốn thẻ KPI, `.progress` với `.progress-bar.theme-*`, `.list-group.list-group-flush` và `.badge.theme-*`; HTML5 ngữ nghĩa (`<aside>`, `<nav aria-label>`, `<main>`, `<header>`, `<section>`) kèm `aria-current="page"` và `role="progressbar"` có `aria-valuenow`; CSS3 sidebar cố định 230px, `--bs-progress-height: 6px`, `:focus-visible`, `scroll-behavior: smooth` và `@media (prefers-reduced-motion: reduce)`.
+
 ## Cấu trúc thư mục
 
 ```text
@@ -421,7 +426,14 @@ cse122-2551261009/
 │       ├── 2-son-doong.jpg
 │       ├── 3-thac-ban-gioc.jpg
 │       └── preview.png
-└── ex29/
+├── ex29/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── preview.png
+└── ex30/
     ├── index.html
     ├── README.md
     ├── css/
@@ -433,7 +445,7 @@ cse122-2551261009/
 ## Cách chạy
 
 1. Tải dự án về máy bằng lệnh: `git clone https://github.com/phamduc0975123-cloud/cse122-2551261009.git`
-2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex28/`).
+2. Truy cập vào thư mục bài tập tương ứng (`ex01/` đến `ex30/`).
 3. Nhấp đúp vào tệp `index.html` để mở trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox) hoặc chạy qua tiện ích **Live Server** trên Visual Studio Code.
 
 ## Ảnh demo
@@ -557,6 +569,10 @@ cse122-2551261009/
 ### Bài 29: Bảng kết quả học tập với Badge & Phân trang
 
 ![Demo Bài 29](ex29/images/preview.png)
+
+### Bài 30: Bảng điều khiển quản trị Admin Dashboard
+
+![Demo Bài 30](ex30/images/preview.png)
 
 ## Tác giả
 
