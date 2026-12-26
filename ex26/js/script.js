@@ -16,3 +16,7 @@ form.addEventListener("submit", (e) => {
   resultBox.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
   resultBox.classList.remove("d-none");
 });
+form.addEventListener("reset", () => {
+  resultBox.textContent = "";
+  resultBox.classList.add("d-none");
+});
