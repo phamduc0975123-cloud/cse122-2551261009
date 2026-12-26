@@ -113,3 +113,19 @@
     function setActivePage(page) {
       if (page < 1 || page > totalPages) return;
       currentPage = page;
+      
+  pageItems.forEach((item) => {
+    const pageNumber = Number(item.dataset.page);
+    if (isNaN(pageNumber)) return;
+
+    const link = item.querySelector(".page-link");
+    const isActive = pageNumber === currentPage;
+    item.classList.toggle("active", isActive);
+
+    if (isActive) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
+}
