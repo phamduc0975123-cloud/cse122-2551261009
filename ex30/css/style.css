@@ -1,4 +1,7 @@
 .sidebar {
+  background-color: #161b22 !important;
+}
+.sidebar {
   width: 230px;
   flex-shrink: 0;
 }
